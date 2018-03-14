@@ -70,7 +70,7 @@ Boolean Venn Diagrams, by ZekNikZ: | KM | (Default) | TP-Side
 Broken Buttons, by Samfun123: | KM | (Default) | TP-Side  
 The Bulb, by Timwi: | IE | possibly | modside  
 Caesar Cipher, by Eluminate: | KM | (Default) | modside  
-Cheap Checkout, by Samfun123: | IE | yes | TP-Side  
+Cheap Checkout, by Samfun123: | IE | yes (stated) | TP-Side  
 Chess Module, by Flamanis: | IE | no (stated) | TP-Side  
 The Clock, by Timwi: | IE | yes | modside  
 Colour Flash, by Ash: | IE | no (stated) | TP-Side  
