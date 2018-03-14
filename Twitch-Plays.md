@@ -59,24 +59,24 @@ Modules handled outside of TP (reviewed):
 Mod Name | IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | Help Message Modside/TP-side  
 --- | --- | --- | ---
 Adventure Game, by Spare Wizard: | IE | no (stated) | TP-Side  
-Adjacent Letters, by Timwi: | KM | (Default) | TP-Side  
+Adjacent Letters, by Timwi: | KM | (Default) | modside 
 Astrology, by Spare Wizard: | IE | yes | TP-Side  
-Battleship, by Timwi: | KM | (Default) | TP-Side  
+Battleship, by Timwi: | KM | (Default) | modside  
 Big Circle, by CaitSith2: | IE | yes | modside  
 Bitmaps, by Timwi: | KM | (Default) | modside 
 Bitwise Operations, by Virepri: | KM | (Default) | TP-Side  
-Blind Alley, by Timwi: | KM | (Default) | TP-Side  
+Blind Alley, by Timwi: | KM | (Default) | modside  
 Boolean Venn Diagrams, by ZekNikZ: | KM | (Default) | TP-Side  
 Broken Buttons, by Samfun123: | KM | (Default) | TP-Side  
 The Bulb, by Timwi: | IE | no (stated) | modside  
-Caesar Cipher, by Eluminate: | KM | (Default) | TP-Side  
+Caesar Cipher, by Eluminate: | KM | (Default) | modside  
 Cheap Checkout, by Samfun123: | IE | yes | TP-Side  
 Chess Module, by Flamanis: | IE | no (stated) | TP-Side  
-The Clock, by Timwi: | IE | no (stated) | modside  
+The Clock, by Timwi: | IE | yes | modside  
 Colour Flash, by Ash: | IE | no (stated) | TP-Side  
 Color Generator, by EternityShack: | IE | yes | modside  
 Color Math, by SL7205: | KM | (Default) | TP-Side  
-Colored Squares, by Timwi: | KM | (Default) | TP-Side  
+Colored Squares, by Timwi: | KM | (Default) | modside 
 Colored Switches, by Timwi: | IE | yes | modside  
 Combination Lock, by Mock Army: | IE | no (stated) | TP-Side  
 Complicated Buttons, by ZekNikZ: | KM | (Default) | TP-Side  
@@ -84,7 +84,7 @@ Connection Check, by clutterArranger: | KM | (Default) | TP-Side
 Coordinates, by Timwi: | IE | yes | modside  
 Creation Module, by Samfun123: | IE | yes (stated) | TP-Side  
 Cruel Piano Keys, by Ash: | IE | no (stated) | TP-Side  
-Double-Oh, by Timwi: | IE | no (Default, but confirmed false) | TP-Side  
+Double-Oh, by Timwi: | IE | yes | modside  
 Fast Math, by SL7205: | KM | (Default) | TP-Side  
 Festive Piano Keys, by Ash: | IE | no (stated) | TP-Side  
 FizzBuzz, by ZekNikZ: | KM | (Default) | TP-Side  
@@ -108,27 +108,29 @@ Monsplode Trading Cards, by clutterArranger: | IE | yes (stated) | modside
 Monsplode Fight, by clutterArranger: | IE | yes (stated) | TP-Side  
 Who’s that Monsplode? By clutterArranger: | KM | (Default) | There actually isn't one. It just says "" which isn't helpful. Though it is a needy, so it's not like it's that big of a deal.  
 Morse-A-Maze, by CaitSith2: | IE | no (stated) | modside  
-Mouse In The Maze, by Konqi: | KM | (Default) | TP-Side  
+Mouse In The Maze, by Konqi: | KM | (Default) | modside 
 Mystic Square, by Konqi: | IE | yes | modside  
 Neutralization, by SL7205: | KM | (Default) | TP-Side  
-Only Connect, by Timwi: | KM | (Default) | TP-Side  
+Only Connect, by Timwi: | KM | (Default) | modside 
 Perspective Pegs, by Spare Wizard: | IE | yes (stated) | modside  
 Perplexing Wires, by Timwi: | KM  | (Default) | modside  
 Rhythms, by Trainzack: | IE | no (stated) | TP-Side  
 Piano Keys, by Ash: | IE | no (stated) | TP-Side  
 Point Of Order, by Timwi: | IE | yes (stated) | modside  
-Rock-Paper-Scissors-Lizard-Spock, by Timwi: | KM | (Default) | TP-Side  
-Rubiks Cube, by Timwi: | IE | yes (stated) | TP-Side  
+Rock-Paper-Scissors-Lizard-Spock, by Timwi: | KM | (Default) | modside  
+Rubiks Cube, by Timwi: | IE | yes (stated) | modside 
 The Screw, by SL7205: | KM | (Default) | TP-Side  
 S.E.T., by Timwi: | KM | (Default) | modside  
 Semaphore, by Ash: | IE | no (stated) | modside  
 Silly Slots, by Perky: | IE | yes | modside  
 Simon Screams, by Timwi: | IE | yes | modside  
 Skewed Slots, by Samfun123: | IE | yes (stated) | TP-Side  
-Souvenir, by Timwi: | KM | (Default) | TP-Side  
+Souvenir, by Timwi: | KM | (Default) | modside 
+The Swan, by Royal Flu$h: | IE | yes | modside
+Symbol Cycle, by Timwi: | IE | yes | modside  
 Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side  
 Text Field, by SL7205: | KM | (Default) | TP-Side  
-Tic-Tac-Toe, by Timwi: | KM | (Default) | TP-Side  
+Tic-Tac-Toe, by Timwi: | KM | (Default) | modside 
 Web Design, by SL7205: | KM | (Default) | TP-Side  
 Wire Placement, by Timwi: | KM | (Default) | TP-Side  
 Word Search, by Timwi: | IE | yes | modside  
@@ -169,7 +171,6 @@ Radiator, by red and Inova
 Refill that Beer, by scripto  
 Sink, by Jokette  
 Sonic The Hedgehog, by Royal Flu$h  
-Symbol Cycle, by Timwi  
 Symbolic Coordinates, by Royal Flu$h  
 Timezones, by federan  
 Visual Impairment, by KingBranBran  
@@ -178,7 +179,6 @@ Waste Management, by red and Inova
 Modules with tentative compatibility:  
 iPhone, by Royal Flu$h (River)  
 Skyrim, by Royal Flu$h (River)  
-The Swan, by Royal Flu$h (CaitSith2)
 
 Modules soon gaining compatibility:  
 European Travel, by Royal Flu$h (Samfun123)  
