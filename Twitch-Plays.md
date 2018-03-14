@@ -62,7 +62,7 @@ Adventure Game, by Spare Wizard: | IE | no (stated) | TP-Side
 Adjacent Letters, by Timwi: | KM | (Default) | modside 
 Astrology, by Spare Wizard: | IE | yes | TP-Side  
 Battleship, by Timwi: | KM | (Default) | modside  
-Big Circle, by CaitSith2: | IE | yes | modside  
+Big Circle, by CaitSith2: | IE | yes (stated) | modside  
 Bitmaps, by Timwi: | KM | (Default) | modside 
 Bitwise Operations, by Virepri: | KM | (Default) | TP-Side  
 Blind Alley, by Timwi: | KM | (Default) | modside  
