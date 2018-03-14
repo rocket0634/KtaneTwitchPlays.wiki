@@ -178,6 +178,7 @@ Waste Management, by red and Inova
 Modules with tentative compatibility:  
 iPhone, by Royal Flu$h (River)  
 Skyrim, by Royal Flu$h (River)
+The Swan, by Royal Flu$h (CaitSith2)  
 
 Modules soon gaining compatibility:  
 European Travel, by Royal Flu$h (Samfun123)  
@@ -191,5 +192,4 @@ Filibuster, by Mock Army
 Lights Out, by AshBash   
 Painting, by AshBash  
 Needy Math, by Mock Army  
-The Swan, by Royal Flu$h (for now)  
 Tetris, by Spare Wizard
