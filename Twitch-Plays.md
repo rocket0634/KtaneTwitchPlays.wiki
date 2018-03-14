@@ -68,7 +68,7 @@ Bitwise Operations, by Virepri: | KM | (Default) | TP-Side
 Blind Alley, by Timwi: | KM | (Default) | modside  
 Boolean Venn Diagrams, by ZekNikZ: | KM | (Default) | TP-Side  
 Broken Buttons, by Samfun123: | KM | (Default) | TP-Side  
-The Bulb, by Timwi: | IE | no (stated) | modside  
+The Bulb, by Timwi: | IE | possibly | modside  
 Caesar Cipher, by Eluminate: | KM | (Default) | modside  
 Cheap Checkout, by Samfun123: | IE | yes | TP-Side  
 Chess Module, by Flamanis: | IE | no (stated) | TP-Side  
@@ -132,7 +132,7 @@ Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side
 Text Field, by SL7205: | KM | (Default) | TP-Side  
 Tic-Tac-Toe, by Timwi: | KM | (Default) | modside 
 Web Design, by SL7205: | KM | (Default) | TP-Side  
-Wire Placement, by Timwi: | KM | (Default) | TP-Side  
+Wire Placement, by Timwi: | KM | (Default) | modside  
 Word Search, by Timwi: | IE | yes | modside  
 X-Ray, by Timwi: | KM | (Default) | TP-Side  
 Yahtzee, by Timwi: | IE | yes (stated)| modside 
