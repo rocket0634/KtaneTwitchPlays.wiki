@@ -56,85 +56,85 @@ Word Scramble [MockArmy]
 
 Modules handled outside of TP (reviewed):  
 
-IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | Help Message Modside/TP-side  
---- | --- | ---
-Adventure Game, by Spare Wizard: IE | no (stated) | TP-Side  
-Adjacent Letters, by Timwi: KM | (Default) | TP-Side  
-Astrology, by Spare Wizard: IE | yes | TP-Side  
-Battleship, by Timwi: KM | (Default) | TP-Side  
-Big Circle, by CaitSith2: IE | yes | modside  
-Bitmaps, by Timwi: KM | (Default) | modside 
-Bitwise Operations, by Virepri: KM | (Default) | TP-Side  
-Blind Alley, by Timwi: KM | (Default) | TP-Side  
-Boolean Venn Diagrams, by ZekNikZ: KM | (Default) | TP-Side  
-Broken Buttons, by Samfun123: KM | (Default) | TP-Side  
-The Bulb, by Timwi: IE | no (stated) | modside  
-Caesar Cipher, by Eluminate: KM | (Default) | TP-Side  
-Cheap Checkout, by Samfun123: IE | yes | TP-Side  
-Chess Module, by Flamanis: IE | no (stated) | TP-Side  
-The Clock, by Timwi: IE | no (stated) | modside  
-Colour Flash, by Ash: IE | no (stated) | TP-Side  
-Color Generator, by EternityShack: IE | yes | modside  
-Color Math, by SL7205: KM | (Default) | TP-Side  
-Colored Squares, by Timwi: KM | (Default) | TP-Side  
-Colored Switches, by Timwi: IE | yes | modside  
-Combination Lock, by Mock Army: IE | no (stated) | TP-Side  
-Complicated Buttons, by ZekNikZ: KM | (Default) | TP-Side  
-Connection Check, by clutterArranger: KM | (Default) | TP-Side  
-Coordinates, by Timwi: IE | yes | modside  
-Creation Module, by Samfun123: IE | yes (stated) | TP-Side  
-Cruel Piano Keys, by Ash: IE | no (stated) | TP-Side  
-Double-Oh, by Timwi: IE | no (Default, but confirmed false) | TP-Side  
-Fast Math, by SL7205: KM | (Default) | TP-Side  
-Festive Piano Keys, by Ash: IE | no (stated) | TP-Side  
-FizzBuzz, by ZekNikZ: KM | (Default) | TP-Side  
-Follow The Leader, by Timwi: KM | (Default) | modside  
-Friendship, by Timwi: IE | yes | modside  
-The Gamepad, by Samfun123: KM | (Default) | modside  
-Gridlock, by Timwi: IE | yes (stated) | modside  
-Hexamaze, by Timwi: IE | yes | modside  
-HTTP Response, by SL7205: KM | (Default) | TP-Side  
-Ice Cream, by ZekNikZ: IE | possibly | modside  
-Laundry, by Flamanis: IE | yes (stated) | TP-Side  
-LED Encryption, by Virepri: KM | (Default) | TP-Side  
-Light Cycle, by Timwi: IE | yes | modside  
-Logic, by SL7205: KM | (Default) | TP-Side  
-Mafia, by Timwi: IE | yes (stated) | modside  
-Mastermind Simple, by Eotall: IE | yes (stated) | modside  
-Mastermind Cruel, by Eotall: IE | yes (stated) | modside  
-Minesweeper, by Samfun123: IE | yes (stated) | modside  
-Modules Against Humanity, by Flamanis: KM | (Default) | TP-Side  
-Monsplode Trading Cards, by clutterArranger: IE | yes (stated) | modside  
-Monsplode Fight, by clutterArranger: IE | yes (stated) | TP-Side  
-Who’s that Monsplode? By clutterArranger: KM | (Default) | There actually isn't one. It just says "" which isn't helpful. Though it is a needy, so it's not like it's that big of a deal.  
-Morse-A-Maze, by CaitSith2: IE | no (stated) | modside  
-Mouse In The Maze, by Konqi: KM | (Default) | TP-Side  
-Mystic Square, by Konqi: IE | yes | modside  
-Neutralization, by SL7205: KM | (Default) | TP-Side  
-Only Connect, by Timwi: KM | (Default) | TP-Side  
-Perspective Pegs, by Spare Wizard: IE | yes (stated) | modside  
-Perplexing Wires, by Timwi: KM | (Default) | modside  
-Rhythms, by Trainzack: IE | no (stated) | TP-Side  
-Piano Keys, by Ash: IE | no (stated) | TP-Side  
-Point Of Order, by Timwi: IE | yes (stated) | modside  
-Rock-Paper-Scissors-Lizard-Spock, by Timwi: KM | (Default) | TP-Side  
-Rubiks Cube, by Timwi: IE | yes (stated) | TP-Side  
-The Screw, by SL7205: KM | (Default) | TP-Side  
-S.E.T., by Timwi: KM | (Default) | modside  
-Semaphore, by Ash: IE | no (stated) | modside  
-Silly Slots, by Perky: IE | yes | modside  
-Simon Screams, by Timwi: IE | yes | modside  
-Skewed Slots, by Samfun123: IE | yes (stated) | TP-Side  
-Souvenir, by Timwi: KM | (Default) | TP-Side  
-Symbolic Password, by ZekNikZ: KM | (Default) | TP-Side  
-Text Field, by SL7205: KM | (Default) | TP-Side  
-Tic-Tac-Toe, by Timwi: KM | (Default) | TP-Side  
-Web Design, by SL7205: KM | (Default) | TP-Side  
-Wire Placement, by Timwi: KM | (Default) | TP-Side  
-Word Search, by Timwi: IE | yes | modside  
-X-Ray, by Timwi: KM | (Default) | TP-Side  
-Yahtzee, by Timwi: IE | yes (stated)| TP-Side  
-Zoo, by Timwi: IE | yes - functionality will be added soon. | modside  
+Mod Name | IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | Help Message Modside/TP-side  
+--- | --- | --- | ---
+Adventure Game, by Spare Wizard: | IE | no (stated) | TP-Side  
+Adjacent Letters, by Timwi: | KM | (Default) | TP-Side  
+Astrology, by Spare Wizard: | IE | yes | TP-Side  
+Battleship, by Timwi: | KM | (Default) | TP-Side  
+Big Circle, by CaitSith2: | IE | yes | modside  
+Bitmaps, by Timwi: | KM | (Default) | modside 
+Bitwise Operations, by Virepri: | KM | (Default) | TP-Side  
+Blind Alley, by Timwi: | KM | (Default) | TP-Side  
+Boolean Venn Diagrams, by ZekNikZ: | KM | (Default) | TP-Side  
+Broken Buttons, by Samfun123: | KM | (Default) | TP-Side  
+The Bulb, by Timwi: | IE | no (stated) | modside  
+Caesar Cipher, by Eluminate: | KM | (Default) | TP-Side  
+Cheap Checkout, by Samfun123: | IE | yes | TP-Side  
+Chess Module, by Flamanis: | IE | no (stated) | TP-Side  
+The Clock, by Timwi: | IE | no (stated) | modside  
+Colour Flash, by Ash: | IE | no (stated) | TP-Side  
+Color Generator, by EternityShack: | IE | yes | modside  
+Color Math, by SL7205: | KM | (Default) | TP-Side  
+Colored Squares, by Timwi: | KM | (Default) | TP-Side  
+Colored Switches, by Timwi: | IE | yes | modside  
+Combination Lock, by Mock Army: | IE | no (stated) | TP-Side  
+Complicated Buttons, by ZekNikZ: | KM | (Default) | TP-Side  
+Connection Check, by clutterArranger: | KM | (Default) | TP-Side  
+Coordinates, by Timwi: | IE | yes | modside  
+Creation Module, by Samfun123: | IE | yes (stated) | TP-Side  
+Cruel Piano Keys, by Ash: | IE | no (stated) | TP-Side  
+Double-Oh, by Timwi: | IE | no (Default, but confirmed false) | TP-Side  
+Fast Math, by SL7205: | KM | (Default) | TP-Side  
+Festive Piano Keys, by Ash: | IE | no (stated) | TP-Side  
+FizzBuzz, by ZekNikZ: | KM | (Default) | TP-Side  
+Follow The Leader, by Timwi: | KM | (Default) | modside  
+Friendship, by Timwi: | IE | yes | modside  
+The Gamepad, by Samfun123: | KM | (Default) | modside  
+Gridlock, by Timwi: | IE | yes (stated) | modside  
+Hexamaze, by Timwi: | IE | yes | modside  
+HTTP Response, by SL7205: | KM | (Default) | TP-Side  
+Ice Cream, by ZekNikZ: | IE | possibly | modside  
+Laundry, by Flamanis: | IE | yes (stated) | TP-Side  
+LED Encryption, by Virepri: | KM | (Default) | TP-Side  
+Light Cycle, by Timwi: | IE | yes | modside  
+Logic, by SL7205: | KM | (Default) | TP-Side  
+Mafia, by Timwi: | IE | yes (stated) | modside  
+Mastermind Simple, by Eotall: | IE | yes (stated) | modside  
+Mastermind Cruel, by Eotall: | IE | yes (stated) | modside  
+Minesweeper, by Samfun123: | IE | yes (stated) | modside  
+Modules Against Humanity, by Flamanis: | KM | (Default) | TP-Side  
+Monsplode Trading Cards, by clutterArranger: | IE | yes (stated) | modside  
+Monsplode Fight, by clutterArranger: | IE | yes (stated) | TP-Side  
+Who’s that Monsplode? By clutterArranger: | KM | (Default) | There actually isn't one. It just says "" which isn't helpful. Though it is a needy, so it's not like it's that big of a deal.  
+Morse-A-Maze, by CaitSith2: | IE | no (stated) | modside  
+Mouse In The Maze, by Konqi: | KM | (Default) | TP-Side  
+Mystic Square, by Konqi: | IE | yes | modside  
+Neutralization, by SL7205: | KM | (Default) | TP-Side  
+Only Connect, by Timwi: | KM | (Default) | TP-Side  
+Perspective Pegs, by Spare Wizard: | IE | yes (stated) | modside  
+Perplexing Wires, by Timwi: | KM  | (Default) | modside  
+Rhythms, by Trainzack: | IE | no (stated) | TP-Side  
+Piano Keys, by Ash: | IE | no (stated) | TP-Side  
+Point Of Order, by Timwi: | IE | yes (stated) | modside  
+Rock-Paper-Scissors-Lizard-Spock, by Timwi: | KM | (Default) | TP-Side  
+Rubiks Cube, by Timwi: | IE | yes (stated) | TP-Side  
+The Screw, by SL7205: | KM | (Default) | TP-Side  
+S.E.T., by Timwi: | KM | (Default) | modside  
+Semaphore, by Ash: | IE | no (stated) | modside  
+Silly Slots, by Perky: | IE | yes | modside  
+Simon Screams, by Timwi: | IE | yes | modside  
+Skewed Slots, by Samfun123: | IE | yes (stated) | TP-Side  
+Souvenir, by Timwi: | KM | (Default) | TP-Side  
+Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side  
+Text Field, by SL7205: | KM | (Default) | TP-Side  
+Tic-Tac-Toe, by Timwi: | KM | (Default) | TP-Side  
+Web Design, by SL7205: | KM | (Default) | TP-Side  
+Wire Placement, by Timwi: | KM | (Default) | TP-Side  
+Word Search, by Timwi: | IE | yes | modside  
+X-Ray, by Timwi: | KM | (Default) | TP-Side  
+Yahtzee, by Timwi: | IE | yes (stated)| modside 
+Zoo, by Timwi: | IE | yes - functionality will be added soon. | modside  
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
 Algebra, by Royal Flu$h  
