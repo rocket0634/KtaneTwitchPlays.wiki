@@ -121,7 +121,7 @@ The Screw, by SL7205: KM | (Default) | TP-Side
 S.E.T., by Timwi: KM | (Default) | modside  
 Semaphore, by Ash: IE | no (stated) | modside  
 Silly Slots, by Perky: IE | yes | modside  
-Simon Screams, by Timwi: IE | Possibly. Someone review the new build. | modside  
+Simon Screams, by Timwi: IE | yes | modside  
 Skewed Slots, by Samfun123: IE | yes (stated) | TP-Side  
 Souvenir, by Timwi: KM | (Default) | TP-Side  
 Symbolic Password, by ZekNikZ: KM | (Default) | TP-Side  
@@ -129,10 +129,10 @@ Text Field, by SL7205: KM | (Default) | TP-Side
 Tic-Tac-Toe, by Timwi: KM | (Default) | TP-Side  
 Web Design, by SL7205: KM | (Default) | TP-Side  
 Wire Placement, by Timwi: KM | (Default) | TP-Side  
-Word Search, by Timwi: IE | no (stated) | TP-Side  
+Word Search, by Timwi: IE | yes | modside  
 X-Ray, by Timwi: KM | (Default) | TP-Side  
 Yahtzee, by Timwi: IE | yes (stated)| TP-Side  
-Zoo, by Timwi: IE | no (stated) | modside  
+Zoo, by Timwi: IE | yes - functionality will be added soon. | modside  
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
 Algebra, by Royal Flu$h  
