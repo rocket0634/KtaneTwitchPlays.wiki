@@ -74,7 +74,7 @@ Cheap Checkout, by Samfun123: | IE | yes (stated) | TP-Side
 Chess Module, by Flamanis: | IE | no (stated) | TP-Side  
 The Clock, by Timwi: | IE | yes | modside  
 Colour Flash, by Ash: | IE | no (stated) | TP-Side  
-Color Generator, by EternityShack: | IE | yes | modside  
+Color Generator, by EternityShack: | IE | yes (stated) | modside  
 Color Math, by SL7205: | KM | (Default) | TP-Side  
 Colored Squares, by Timwi: | KM | (Default) | modside 
 Colored Switches, by Timwi: | IE | yes | modside  
