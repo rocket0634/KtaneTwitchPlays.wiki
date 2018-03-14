@@ -134,7 +134,7 @@ Tic-Tac-Toe, by Timwi: | KM | (Default) | modside
 Web Design, by SL7205: | KM | (Default) | TP-Side  
 Wire Placement, by Timwi: | KM | (Default) | modside  
 Word Search, by Timwi: | IE | yes | modside  
-X-Ray, by Timwi: | KM | (Default) | TP-Side  
+X-Ray, by Timwi: | KM | (Default) | modside  
 Yahtzee, by Timwi: | IE | yes (stated)| modside 
 Zoo, by Timwi: | IE | yes - functionality will be added soon. | modside  
 
