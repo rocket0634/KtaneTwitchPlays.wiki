@@ -23,7 +23,7 @@ MorseCode + Translated Morse Code by Tharagon
 Morsematics [Hexicube]  
 Motion Sense [Bashly]  
 Murder [Asmir]  
-Needy Answering [Hexicube]  
+Needy Answering Questions [Hexicube]  
 Needy Beer [scripto]  
 Needy Capacitor  
 Needy Knobs  
@@ -86,6 +86,7 @@ Double-Oh, by Timwi: IE | no (Default, but confirmed false) | TP-Side
 Fast Math, by SL7205: KM | (Default) | TP-Side  
 Festive Piano Keys, by Ash: IE | no (stated) | TP-Side  
 FizzBuzz, by ZekNikZ: KM | (Default) | TP-Side  
+Follow The Leader, by Timwi: KM | (Default) | TP-Side  
 Friendship, by Timwi: IE | no (stated) | TP-Side  
 The Gamepad, by Samfun123: KM | (Default) | modside  
 Gridlock, by Timwi: IE | yes (stated) | modside  
@@ -134,7 +135,43 @@ Yahtzee, by Timwi: IE | yes (stated)| TP-Side
 Zoo, by Timwi: IE | no (stated) | modside  
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
-Flags, by Piggered
+Algebra, by Royal Flu$h  
+Backgrounds, by JoketteWuzHere: KM | (Default)  
+Binary LEDs, by Willowyn: IE | yes  
+Blind Maze, by JoketteWuzHere: KM | (Default)  
+Braille, by Timwi  
+Burglar Alarm, by Marksam32  
+Button Masher, by McDude73 KM | (Default) | may not have help message  
+Button Sequences, by ZekNikZ  
+Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel  
+Error Codes, by mookieg849  
+Faulty Backgrounds, by JoketteWuzHere  
+Flags, by Piggered  
+Game of Life and Cruel Game of Life by Eotall (Yes I know Cruel Game of Life is 'broken' but it's still TP compatible)  
+Human Resources, by Timwi  
+Hunting, by taggedjc  
+Identity Parade, by Royal Flu$h  
+The Jukebox, by Royal Flu$h  
+LED Grid, by Royal Flu$h  
+Maintenance, by Royal Flu$h  
+Mashematics, by Marksam32  
+Modern Cipher, by TheFe  
+Mortal Kombat, by Royal Flu$h  
+Nonogram, by Piggered  
+Poetry, by clutterArranger  
+Poker, by Royal Flu$h  
+Polyhedral Maze, by Timwi  
+Press X, by ThatGuyCalledJules  
+QR Code, by SL7205: KM | (Default) | May not have help message  
+Radiator, by red and Inova  
+Refill that Beer, by scripto  
+Sink, by Jokette  
+Sonic The Hedgehog, by Royal Flu$h  
+Symbol Cycle, by Timwi  
+Symbolic Coordinates, by Royal Flu$h  
+Timezones, by federan  
+Visual Impairment, by KingBranBran  
+Waste Management, by red and Inova
 
 Modules with tentative compatibility:  
 iPhone, by Royal Flu$h (River)  
@@ -150,6 +187,7 @@ Unsupported Modules:
 
 Filibuster, by Mock Army  
 Lights Out, by AshBash  
+Motion Sensor, by AshBash (why is this listed as compatible on Timwi's website though)  
 Painting, by AshBash  
 Needy Math, by Mock Army  
 The Swan, by Royal Flu$h (for now)  
