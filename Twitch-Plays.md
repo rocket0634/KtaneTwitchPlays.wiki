@@ -92,7 +92,7 @@ The Gamepad, by Samfun123: KM | (Default) | modside
 Gridlock, by Timwi: IE | yes (stated) | modside  
 Hexamaze, by Timwi: IE | yes | modside  
 HTTP Response, by SL7205: KM | (Default) | TP-Side  
-Ice Cream, by ZekNikZ: IE | no (stated) | modside  
+Ice Cream, by ZekNikZ: IE | possibly | modside  
 Laundry, by Flamanis: IE | yes (stated) | TP-Side  
 LED Encryption, by Virepri: KM | (Default) | TP-Side  
 Light Cycle, by Timwi: IE | yes | modside  
