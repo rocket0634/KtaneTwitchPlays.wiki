@@ -1,0 +1,156 @@
+List of modules that are handled straight through Twitch Plays, including Vanilla Modules:
+3D Maze [Spare Wizard]
+Alphabet [Mitterdoo]
+Anagrams [MockArmy]
+Chord Qualities [TrainZack]
+Color Morse [ZekNikZ | Skipp]
+Crazy Talk [Perky]
+Cryptography [Perky]
+Curriculum [Fixdoll]
+Edgework [ZekNikZ | Ion Lee]
+Emoji Math [MockArmy]
+English Test [Lupo511]
+Extended Password [taggedjc+TWGaming]
+Foreign Exchange Rates [Perky]
+Forget Me Not [Hexicube]
+Keypad
+Lettered Keys [Mage]
+Listening [Perky]
+Mazes
+Memory
+Microcontroller [Flush] (Not to be confused with Royal Flu$h)
+MorseCode + Translated Morse Code by Tharagon
+Morsematics [Hexicube]
+Motion Sense [Bashly]
+Murder [Asmir]
+Needy Answering [Hexicube]
+Needy Beer [scripto]
+Needy Capacitor
+Needy Knobs
+Needy Rotary Phone [Hexicube]
+Needy Vent Gas + Needy Vent Gas Translated by Tharagon
+Number Pad [mitterdoo]
+Orientation Cube [Perky]
+Passwords + Passwords Translated by Tharagon
+Plumbing [Hexicube]
+Probing [Perky]
+Resistors [Onyxite]
+Round Keypad [Hexicube]
+Safety Safe [Hexicube]
+Sea Shells [Asmir]
+Shapeshift [Asmir]
+Simon Says
+Simon States [Hexicube]
+Square Button [Hexicube]
+Switches [Brian Fetter]
+The Button/Big Button + Translated Button by Tharagon
+Third Base [Asmir]
+Turn The Key [Perky]
+Turn The Keys [Perky]
+Two Bits [Kaneb]
+Who’s on First + Who’s on First Translated by Tharagon
+Complicated Wires/Complex Wires
+Wire Sequences
+Wires
+Word Scramble [MockArmy]
+
+Modules handled outside of TP (reviewed):
+IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | Help Message Modside/TP-side
+Adventure Game, by Spare Wizard: IE | no (stated) | TP-Side
+Adjacent Letters, by Timwi: KM | (Default) | TP-Side
+Astrology, by Spare Wizard: IE | yes | TP-Side
+Battleship, by Timwi: KM | (Default) | TP-Side
+Big Circle, by CaitSith2: IE | yes | modside
+Bitmaps, by Timwi: KM | (Default) | TP-Side
+Bitwise Operations, by Virepri: KM | (Default) | TP-Side
+Blind Alley, by Timwi: KM | (Default) | TP-Side
+Boolean Venn Diagrams, by ZekNikZ: KM | (Default) | TP-Side
+Broken Buttons, by Samfun123: KM | (Default) | TP-Side
+The Bulb, by Timwi: IE | no (stated) | modside
+Caesar Cipher, by Eluminate: KM | (Default) | TP-Side
+Cheap Checkout, by Samfun123: IE | yes | TP-Side
+Chess Module, by Flamanis: IE | no (stated) | TP-Side
+The Clock, by Timwi: IE | no (stated) | modside
+Colour Flash, by Ash: IE | no (stated) | TP-Side
+Color Generator, by EternityShack: IE | yes | modside
+Color Math, by SL7205: KM | (Default) | TP-Side
+Colored Squares, by Timwi: KM | (Default) | TP-Side
+Colored Switches, by Timwi: IE | yes | modside
+Combination Lock, by Mock Army: IE | no (stated) | TP-Side
+Complicated Buttons, by ZekNikZ: KM | (Default) | TP-Side
+Connection Check, by clutterArranger: KM | (Default) | TP-Side
+Coordinates, by Timwi: IE | no (stated) | TP-Side
+Creation Module, by Samfun123: IE | yes (stated) | TP-Side
+Cruel Piano Keys, by Ash: IE | no (stated) | TP-Side
+Double-Oh, by Timwi: IE | no (Default, but confirmed false) | TP-Side
+Fast Math, by SL7205: KM | (Default) | TP-Side
+Festive Piano Keys, by Ash: IE | no (stated) | TP-Side
+FizzBuzz, by ZekNikZ: KM | (Default) | TP-Side
+Friendship, by Timwi: IE | no (stated) | TP-Side
+The Gamepad, by Samfun123: KM | (Default) | modside
+Gridlock, by Timwi: IE | yes (stated) | modside
+Hexamaze, by Timwi: IE | no (stated) | modside
+HTTP Response, by SL7205: KM | (Default) | TP-Side
+Ice Cream, by ZekNikZ: IE | no (stated) | modside
+Laundry, by Flamanis: IE | yes (stated) | TP-Side
+LED Encryption, by Virepri: KM | (Default) | TP-Side
+Light Cycle, by Timwi: IE | no (stated) | TP-Side
+Logic, by SL7205: KM | (Default) | TP-Side
+Mafia, by Timwi: IE | yes (stated) | modside
+Mastermind Simple, by Eotall: IE | yes (stated) | modside
+Mastermind Cruel, by Eotall: IE | yes (stated) | modside
+Minesweeper, by Samfun123: IE | yes (stated) | modside
+Modules Against Humanity, by Flamanis: KM | (Default) | TP-Side
+Monsplode Trading Cards, by clutterArranger: IE | yes (stated) | modside
+Monsplode Fight, by clutterArranger: IE | yes (stated) | TP-Side
+Who’s that Monsplode? By clutterArranger: KM | (Default) | There actually isn't one. It just says "" which isn't helpful. Though it is a needy, so it's not like it's that big of a deal.
+Morse-A-Maze, by CaitSith2: IE | no (stated) | modside
+Mouse In The Maze, by Konqi: KM | (Default) | TP-Side
+Mystic Square, by Konqi: IE | no (stated) | TP-Side
+Neutralization, by SL7205: KM | (Default) | TP-Side
+Only Connect, by Timwi: KM | (Default) | TP-Side
+Perspective Pegs, by Spare Wizard: IE | yes (stated) | modside
+Perplexing Wires, by Timwi: KM | (Default) | modside
+Rhythms, by Trainzack: IE | no (stated) | TP-Side
+Piano Keys, by Ash: IE | no (stated) | TP-Side
+Point Of Order, by Timwi: IE | yes (stated) | modside
+Rock-Paper-Scissors-Lizard-Spock, by Timwi: KM | (Default) | TP-Side
+Rubiks Cube, by Timwi: IE | yes (stated) | TP-Side
+The Screw, by SL7205: KM | (Default) | TP-Side
+S.E.T., by Timwi: KM | (Default) | modside
+Semaphore, by Ash: IE | no (stated) | modside
+Silly Slots, by Perky: IE | no (stated) | TP-Side
+Simon Screams, by Timwi: IE | no (stated) | TP-Side
+Skewed Slots, by Samfun123: IE | yes (stated) | TP-Side
+Souvenir, by Timwi: KM | (Default) | TP-Side
+Symbolic Password, by ZekNikZ: KM | (Default) | TP-Side
+Text Field, by SL7205: KM | (Default) | TP-Side
+Tic-Tac-Toe, by Timwi: KM | (Default) | TP-Side
+Web Design, by SL7205: KM | (Default) | TP-Side
+Wire Placement, by Timwi: KM | (Default) | TP-Side
+Word Search, by Timwi: IE | no (stated) | TP-Side
+X-Ray, by Timwi: KM | (Default) | TP-Side
+Yahtzee, by Timwi: IE | yes (stated)| TP-Side
+Zoo, by Timwi: IE | no (stated) | modside
+
+Modules not yet reviewed, and are compatible (All help messages are modside):
+Flags, by Piggered
+
+Modules with tentative compatibility:
+iPhone, by Royal Flu$h (River)
+Skyrim, by Royal Flu$h (River)
+
+Modules soon gaining compatibility:
+European Travel, by Royal Flu$h (Samfun123)
+
+Modules not containing TP Support:
+Dating Sim, by ExE (Technically unsupported, since the module is broken)
+
+Unsupported Modules:
+
+Filibuster, by Mock Army
+Lights Out, by AshBash
+Painting, by AshBash
+Needy Math, by Mock Army
+The Swan, by Royal Flu$h (for now)
+Tetris, by Spare Wizard
