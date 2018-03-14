@@ -86,7 +86,7 @@ Double-Oh, by Timwi: IE | no (Default, but confirmed false) | TP-Side
 Fast Math, by SL7205: KM | (Default) | TP-Side  
 Festive Piano Keys, by Ash: IE | no (stated) | TP-Side  
 FizzBuzz, by ZekNikZ: KM | (Default) | TP-Side  
-Follow The Leader, by Timwi: KM | (Default) | TP-Side  
+Follow The Leader, by Timwi: KM | (Default) | modside  
 Friendship, by Timwi: IE | yes | modside  
 The Gamepad, by Samfun123: KM | (Default) | modside  
 Gridlock, by Timwi: IE | yes (stated) | modside  
