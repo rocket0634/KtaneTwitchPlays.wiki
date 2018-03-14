@@ -79,7 +79,7 @@ Colored Switches, by Timwi: IE | yes | modside
 Combination Lock, by Mock Army: IE | no (stated) | TP-Side  
 Complicated Buttons, by ZekNikZ: KM | (Default) | TP-Side  
 Connection Check, by clutterArranger: KM | (Default) | TP-Side  
-Coordinates, by Timwi: IE | no (stated) | TP-Side  
+Coordinates, by Timwi: IE | yes | modside  
 Creation Module, by Samfun123: IE | yes (stated) | TP-Side  
 Cruel Piano Keys, by Ash: IE | no (stated) | TP-Side  
 Double-Oh, by Timwi: IE | no (Default, but confirmed false) | TP-Side  
@@ -87,15 +87,15 @@ Fast Math, by SL7205: KM | (Default) | TP-Side
 Festive Piano Keys, by Ash: IE | no (stated) | TP-Side  
 FizzBuzz, by ZekNikZ: KM | (Default) | TP-Side  
 Follow The Leader, by Timwi: KM | (Default) | TP-Side  
-Friendship, by Timwi: IE | no (stated) | TP-Side  
+Friendship, by Timwi: IE | yes | modside  
 The Gamepad, by Samfun123: KM | (Default) | modside  
 Gridlock, by Timwi: IE | yes (stated) | modside  
-Hexamaze, by Timwi: IE | no (stated) | modside  
+Hexamaze, by Timwi: IE | yes | modside  
 HTTP Response, by SL7205: KM | (Default) | TP-Side  
 Ice Cream, by ZekNikZ: IE | no (stated) | modside  
 Laundry, by Flamanis: IE | yes (stated) | TP-Side  
 LED Encryption, by Virepri: KM | (Default) | TP-Side  
-Light Cycle, by Timwi: IE | no (stated) | TP-Side  
+Light Cycle, by Timwi: IE | yes | modside  
 Logic, by SL7205: KM | (Default) | TP-Side  
 Mafia, by Timwi: IE | yes (stated) | modside  
 Mastermind Simple, by Eotall: IE | yes (stated) | modside  
@@ -107,7 +107,7 @@ Monsplode Fight, by clutterArranger: IE | yes (stated) | TP-Side
 Who’s that Monsplode? By clutterArranger: KM | (Default) | There actually isn't one. It just says "" which isn't helpful. Though it is a needy, so it's not like it's that big of a deal.  
 Morse-A-Maze, by CaitSith2: IE | no (stated) | modside  
 Mouse In The Maze, by Konqi: KM | (Default) | TP-Side  
-Mystic Square, by Konqi: IE | no (stated) | TP-Side  
+Mystic Square, by Konqi: IE | yes | modside  
 Neutralization, by SL7205: KM | (Default) | TP-Side  
 Only Connect, by Timwi: KM | (Default) | TP-Side  
 Perspective Pegs, by Spare Wizard: IE | yes (stated) | modside  
@@ -120,8 +120,8 @@ Rubiks Cube, by Timwi: IE | yes (stated) | TP-Side
 The Screw, by SL7205: KM | (Default) | TP-Side  
 S.E.T., by Timwi: KM | (Default) | modside  
 Semaphore, by Ash: IE | no (stated) | modside  
-Silly Slots, by Perky: IE | no (stated) | TP-Side  
-Simon Screams, by Timwi: IE | no (stated) | TP-Side  
+Silly Slots, by Perky: IE | yes | modside  
+Simon Screams, by Timwi: IE | Possibly. Someone review the new build. | modside  
 Skewed Slots, by Samfun123: IE | yes (stated) | TP-Side  
 Souvenir, by Timwi: KM | (Default) | TP-Side  
 Symbolic Password, by ZekNikZ: KM | (Default) | TP-Side  
