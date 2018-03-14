@@ -55,7 +55,9 @@ Wires
 Word Scramble [MockArmy]  
 
 Modules handled outside of TP (reviewed):  
+
 IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | Help Message Modside/TP-side  
+--- | --- | ---
 Adventure Game, by Spare Wizard: IE | no (stated) | TP-Side  
 Adjacent Letters, by Timwi: KM | (Default) | TP-Side  
 Astrology, by Spare Wizard: IE | yes | TP-Side  
