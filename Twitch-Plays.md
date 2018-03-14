@@ -61,7 +61,7 @@ Adjacent Letters, by Timwi: KM | (Default) | TP-Side
 Astrology, by Spare Wizard: IE | yes | TP-Side  
 Battleship, by Timwi: KM | (Default) | TP-Side  
 Big Circle, by CaitSith2: IE | yes | modside  
-Bitmaps, by Timwi: KM | (Default) | TP-Side  
+Bitmaps, by Timwi: KM | (Default) | modside 
 Bitwise Operations, by Virepri: KM | (Default) | TP-Side  
 Blind Alley, by Timwi: KM | (Default) | TP-Side  
 Boolean Venn Diagrams, by ZekNikZ: KM | (Default) | TP-Side  
