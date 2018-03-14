@@ -186,8 +186,7 @@ Dating Sim, by ExE (Technically unsupported, since the module is broken)
 Unsupported Modules:
 
 Filibuster, by Mock Army  
-Lights Out, by AshBash  
-Motion Sensor, by AshBash (why is this listed as compatible on Timwi's website though)  
+Lights Out, by AshBash   
 Painting, by AshBash  
 Needy Math, by Mock Army  
 The Swan, by Royal Flu$h (for now)  
