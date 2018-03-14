@@ -177,8 +177,8 @@ Waste Management, by red and Inova
 
 Modules with tentative compatibility:  
 iPhone, by Royal Flu$h (River)  
-Skyrim, by Royal Flu$h (River)
-The Swan, by Royal Flu$h (CaitSith2)  
+Skyrim, by Royal Flu$h (River)  
+The Swan, by Royal Flu$h (CaitSith2)
 
 Modules soon gaining compatibility:  
 European Travel, by Royal Flu$h (Samfun123)  
