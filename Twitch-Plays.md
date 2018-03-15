@@ -174,15 +174,12 @@ Sonic The Hedgehog, by Royal Flu$h
 Symbolic Coordinates, by Royal Flu$h  
 Timezones, by federan  
 Visual Impairment, by KingBranBran  
-Waste Management, by red and Inova
-
-Modules with tentative compatibility:  
-Skyrim, by Royal Flu$h (River - TP-side)  
+Waste Management, by red and Inova 
 
 Modules soon gaining compatibility:  
 European Travel, by Royal Flu$h (Samfun123) 
 iPhone, by Royal Flu$h (River)   
-Skyrim, by Royal Flu$h
+Skyrim, by Royal Flu$h (Timwi)
 
 Modules not containing TP Support:  
 Dating Sim, by ExE (Technically unsupported, since the module is broken)
