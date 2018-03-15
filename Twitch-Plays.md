@@ -178,7 +178,7 @@ Waste Management, by red and Inova
 
 Modules soon gaining compatibility:  
 European Travel, by Royal Flu$h (Samfun123) 
-iPhone, by Royal Flu$h (River)   
+iPhone, by Royal Flu$h (River) 
 Skyrim, by Royal Flu$h (Timwi)
 
 Modules not containing TP Support:  
