@@ -177,11 +177,12 @@ Visual Impairment, by KingBranBran
 Waste Management, by red and Inova
 
 Modules with tentative compatibility:  
-iPhone, by Royal Flu$h (River)  
-Skyrim, by Royal Flu$h (River)  
+Skyrim, by Royal Flu$h (River - TP-side)  
 
 Modules soon gaining compatibility:  
-European Travel, by Royal Flu$h (Samfun123)  
+European Travel, by Royal Flu$h (Samfun123) 
+iPhone, by Royal Flu$h (River)   
+Skyrim, by Royal Flu$h
 
 Modules not containing TP Support:  
 Dating Sim, by ExE (Technically unsupported, since the module is broken)
