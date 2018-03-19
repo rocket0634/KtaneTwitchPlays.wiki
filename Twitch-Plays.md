@@ -1,6 +1,5 @@
 List of modules that are handled straight through Twitch Plays, including Vanilla Modules:  
 3D Maze [Spare Wizard]  
-Alphabet [Mitterdoo]  
 Anagrams [MockArmy]  
 Chord Qualities [TrainZack]  
 Color Morse [ZekNikZ | Skipp]  
@@ -29,7 +28,6 @@ Needy Capacitor
 Needy Knobs  
 Needy Rotary Phone [Hexicube]  
 Needy Vent Gas + Needy Vent Gas Translated by Tharagon  
-Number Pad [mitterdoo]  
 Orientation Cube [Perky]  
 Passwords + Passwords Translated by Tharagon  
 Plumbing [Hexicube]  
@@ -59,7 +57,8 @@ Modules handled outside of TP (reviewed):
 Mod Name | IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | Help Message Modside/TP-side  
 --- | --- | --- | ---
 Adventure Game, by Spare Wizard: | IE | no (stated) | TP-Side  
-Adjacent Letters, by Timwi: | KM | (Default) | modside 
+Adjacent Letters, by Timwi: | KM | (Default) | modside  
+Alphabet, by Mitterdoo: | IE | yes (stated) | modside  
 Astrology, by Spare Wizard: | IE | yes | TP-Side  
 Battleship, by Timwi: | KM | (Default) | modside  
 Big Circle, by CaitSith2: | IE | yes (stated) | modside  
@@ -94,7 +93,7 @@ The Gamepad, by Samfun123: | KM | (Default) | modside
 Gridlock, by Timwi: | IE | yes (stated) | modside  
 Hexamaze, by Timwi: | IE | yes | modside  
 HTTP Response, by SL7205: | KM | (Default) | TP-Side  
-Ice Cream, by ZekNikZ: | IE | possibly | modside  
+Ice Cream, by ZekNikZ: | IE | yes | modside  
 Laundry, by Flamanis: | IE | yes (stated) | TP-Side  
 LED Encryption, by Virepri: | KM | (Default) | TP-Side  
 Light Cycle, by Timwi: | IE | yes | modside  
@@ -110,7 +109,8 @@ Who’s that Monsplode? By clutterArranger: | KM | (Default) | There actually is
 Morse-A-Maze, by CaitSith2: | IE | no (stated) | modside  
 Mouse In The Maze, by Konqi: | KM | (Default) | modside 
 Mystic Square, by Konqi: | IE | yes | modside  
-Neutralization, by SL7205: | KM | (Default) | TP-Side  
+Neutralization, by SL7205: | KM | (Default) | TP-Side   
+Number Pad, by mitterdoo: | IE | yes (stated) | modside  
 Only Connect, by Timwi: | KM | (Default) | modside 
 Perspective Pegs, by Spare Wizard: | IE | yes (stated) | modside  
 Perplexing Wires, by Timwi: | KM  | (Default) | modside  
