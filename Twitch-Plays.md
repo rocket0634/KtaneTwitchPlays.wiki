@@ -11,7 +11,6 @@ Emoji Math [MockArmy]
 English Test [Lupo511]  
 Extended Password [taggedjc+TWGaming]  
 Foreign Exchange Rates [Perky]  
-Forget Me Not [Hexicube]  
 Keypad  
 Lettered Keys [Mage]  
 Listening [Perky]  
@@ -39,7 +38,6 @@ Sea Shells [Asmir]
 Shapeshift [Asmir]  
 Simon Says  
 Simon States [Hexicube]  
-Square Button [Hexicube]  
 Switches [Brian Fetter]  
 The Button/Big Button + Translated Button by Tharagon  
 Third Base [Asmir]  
@@ -151,6 +149,7 @@ Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel
 Error Codes, by mookieg849  
 Faulty Backgrounds, by JoketteWuzHere  
 Flags, by Piggered  
+Forget Me Not, by Hexicube  
 Game of Life and Cruel Game of Life by Eotall (Yes I know Cruel Game of Life is 'broken' but it's still TP compatible)  
 Human Resources, by Timwi  
 Hunting, by taggedjc  
@@ -169,8 +168,10 @@ Press X, by ThatGuyCalledJules
 QR Code, by SL7205: KM | (Default) | May not have help message  
 Radiator, by red and Inova  
 Refill that Beer, by scripto  
+Rubiks Clock, by Groover  
 Sink, by Jokette  
 Sonic The Hedgehog, by Royal Flu$h  
+Square Button, by Hexicube  
 Symbolic Coordinates, by Royal Flu$h  
 Timezones, by federan  
 Visual Impairment, by KingBranBran  
@@ -182,7 +183,10 @@ iPhone, by Royal Flu$h (River)
 Skyrim, by Royal Flu$h (Timwi)
 
 Modules not containing TP Support:  
-Dating Sim, by ExE (Technically unsupported, since the module is broken)
+Dating Sim, by ExE (Technically unsupported, since the module is broken)  
+Error Codes, by mookieg849  
+Rapid Buttons, by Royal Flu$h  
+The Stopwatch, by Royal Flu$h
 
 Unsupported Modules:
 
