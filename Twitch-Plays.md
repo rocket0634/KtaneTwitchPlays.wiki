@@ -185,6 +185,7 @@ Skyrim, by Royal Flu$h (Timwi)
 Modules not containing TP Support:  
 Dating Sim, by ExE (Technically unsupported, since the module is broken)  
 Error Codes, by mookieg849  
+Pie, by KingBranBran  
 Rapid Buttons, by Royal Flu$h  
 The Stopwatch, by Royal Flu$h
 
