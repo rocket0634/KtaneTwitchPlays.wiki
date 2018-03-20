@@ -188,10 +188,12 @@ Error Codes, by mookieg849
 Rapid Buttons, by Royal Flu$h  
 The Stopwatch, by Royal Flu$h
 
-Unsupported Modules:
-
+Unsupported Modules:  
 Filibuster, by Mock Army  
 Lights Out, by AshBash   
 Painting, by AshBash  
 Needy Math, by Mock Army  
 Tetris, by Spare Wizard
+
+Unknown:  
+Font Selector, by JoketteWuzHere
