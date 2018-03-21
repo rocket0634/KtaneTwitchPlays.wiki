@@ -163,6 +163,7 @@ Mashematics, by Marksam32
 Modern Cipher, by TheFe  
 Mortal Kombat, by Royal Flu$h  
 Nonogram, by Piggered  
+Pie, by KingBranBran  
 Poetry, by clutterArranger  
 Poker, by Royal Flu$h  
 Polyhedral Maze, by Timwi  
@@ -186,7 +187,6 @@ Skyrim, by Royal Flu$h (Timwi)
 Modules not containing TP Support:  
 Dating Sim, by ExE (Technically unsupported, since the module is broken)  
 Error Codes, by mookieg849  
-Pie, by KingBranBran  
 Rapid Buttons, by Royal Flu$h  
 The Stopwatch, by Royal Flu$h
 
