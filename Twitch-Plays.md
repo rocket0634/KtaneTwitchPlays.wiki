@@ -20,8 +20,7 @@ Microcontroller [Flush] (Not to be confused with Royal Flu$h)
 MorseCode + Translated Morse Code by Tharagon  
 Morsematics [Hexicube]  
 Motion Sense [Bashly]  
-Murder [Asmir]  
-Needy Answering Questions [Hexicube]  
+Murder [Asmir]    
 Needy Beer [scripto]  
 Needy Capacitor  
 Needy Knobs  
@@ -32,7 +31,6 @@ Passwords + Passwords Translated by Tharagon
 Plumbing [Hexicube]  
 Probing [Perky]  
 Resistors [Onyxite]  
-Round Keypad [Hexicube]  
 Safety Safe [Hexicube]  
 Sea Shells [Asmir]  
 Shapeshift [Asmir]  
@@ -57,6 +55,7 @@ Mod Name | IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | H
 Adventure Game, by Spare Wizard: | IE | no (stated) | TP-Side  
 Adjacent Letters, by Timwi: | KM | (Default) | modside  
 Alphabet, by Mitterdoo: | IE | yes (stated) | modside  
+Needy Answering Questions, by Hexicube | IE | yes (stated) | modside
 Astrology, by Spare Wizard: | IE | yes | TP-Side  
 Battleship, by Timwi: | KM | (Default) | modside  
 Big Circle, by CaitSith2: | IE | yes (stated) | modside  
@@ -86,6 +85,7 @@ Fast Math, by SL7205: | KM | (Default) | TP-Side
 Festive Piano Keys, by Ash: | IE | no (stated) | TP-Side  
 FizzBuzz, by ZekNikZ: | KM | (Default) | TP-Side  
 Follow The Leader, by Timwi: | KM | (Default) | modside  
+Forget Me Not, by Hexicube: | IE | yes (stated) | modside
 Friendship, by Timwi: | IE | yes | modside  
 The Gamepad, by Samfun123: | KM | (Default) | modside  
 Gridlock, by Timwi: | IE | yes (stated) | modside  
@@ -116,6 +116,7 @@ Rhythms, by Trainzack: | IE | no (stated) | TP-Side
 Piano Keys, by Ash: | IE | no (stated) | TP-Side  
 Point Of Order, by Timwi: | IE | yes (stated) | modside  
 Rock-Paper-Scissors-Lizard-Spock, by Timwi: | KM | (Default) | modside  
+Round Keypad, by Hexicube: | IE | yes (stated) | modside  
 Rubiks Cube, by Timwi: | IE | yes (stated) | modside 
 The Screw, by SL7205: | KM | (Default) | TP-Side  
 S.E.T., by Timwi: | KM | (Default) | modside  
@@ -124,6 +125,7 @@ Silly Slots, by Perky: | IE | yes | modside
 Simon Screams, by Timwi: | IE | yes | modside  
 Skewed Slots, by Samfun123: | IE | yes (stated) | TP-Side  
 Souvenir, by Timwi: | KM | (Default) | modside 
+Square Button, by Hexicube | IE | yes (stated) | modside  
 The Swan, by Royal Flu$h: | IE | yes | modside
 Symbol Cycle, by Timwi: | IE | yes | modside  
 Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side  
@@ -150,7 +152,6 @@ Error Codes, by mookieg849
 Faulty Backgrounds, by JoketteWuzHere  
 Flags, by Piggered  
 Font Selector, by JoketteWuzHere  
-Forget Me Not, by Hexicube  
 Game of Life and Cruel Game of Life by Eotall (Yes I know Cruel Game of Life is 'broken' but it's still TP compatible)  
 Human Resources, by Timwi  
 Hunting, by taggedjc  
@@ -172,7 +173,6 @@ Refill that Beer, by scripto
 Rubiks Clock, by Groover  
 Sink, by Jokette  
 Sonic The Hedgehog, by Royal Flu$h  
-Square Button, by Hexicube  
 Symbolic Coordinates, by Royal Flu$h  
 Timezones, by federan  
 Visual Impairment, by KingBranBran  
