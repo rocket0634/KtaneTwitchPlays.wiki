@@ -149,6 +149,7 @@ Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel
 Error Codes, by mookieg849  
 Faulty Backgrounds, by JoketteWuzHere  
 Flags, by Piggered  
+Font Selector, by JoketteWuzHere  
 Forget Me Not, by Hexicube  
 Game of Life and Cruel Game of Life by Eotall (Yes I know Cruel Game of Life is 'broken' but it's still TP compatible)  
 Human Resources, by Timwi  
@@ -195,6 +196,3 @@ Lights Out, by AshBash
 Painting, by AshBash  
 Needy Math, by Mock Army  
 Tetris, by Spare Wizard
-
-Unknown:  
-Font Selector, by JoketteWuzHere
