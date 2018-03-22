@@ -156,6 +156,7 @@ Game of Life and Cruel Game of Life by Eotall (Yes I know Cruel Game of Life is 
 Human Resources, by Timwi  
 Hunting, by taggedjc  
 Identity Parade, by Royal Flu$h  
+iPhone, by Royal Flu$h  
 The Jukebox, by Royal Flu$h  
 LED Grid, by Royal Flu$h  
 Maintenance, by Royal Flu$h  
@@ -173,6 +174,7 @@ Radiator, by red and Inova
 Refill that Beer, by scripto  
 Rubiks Clock, by Groover  
 Sink, by Jokette  
+Skyrim, by Royal Flu$h  
 Sonic The Hedgehog, by Royal Flu$h  
 Symbolic Coordinates, by Royal Flu$h  
 Timezones, by federan  
@@ -181,8 +183,6 @@ Waste Management, by red and Inova
 
 Modules soon gaining compatibility:  
 European Travel, by Royal Flu$h (Samfun123)  
-iPhone, by Royal Flu$h (River)  
-Skyrim, by Royal Flu$h (Timwi)
 
 Modules not containing TP Support:  
 Dating Sim, by ExE (Technically unsupported, since the module is broken)  
