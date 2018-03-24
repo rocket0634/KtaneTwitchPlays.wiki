@@ -136,7 +136,7 @@ Wire Placement, by Timwi: | KM | (Default) | modside
 Word Search, by Timwi: | IE | yes | modside  
 X-Ray, by Timwi: | KM | (Default) | modside  
 Yahtzee, by Timwi: | IE | yes (stated)| modside 
-Zoo, by Timwi: | IE | yes - functionality will be added soon. | modside  
+Zoo, by Timwi: | IE | yes | modside  
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
 Algebra, by Royal Flu$h  
