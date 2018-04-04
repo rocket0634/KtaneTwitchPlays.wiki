@@ -1,5 +1,4 @@
 List of modules that are handled straight through Twitch Plays, including Vanilla Modules:  
-3D Maze [Spare Wizard]  
 Anagrams [MockArmy]  
 Chord Qualities [TrainZack]  
 Color Morse [ZekNikZ | Skipp]  
@@ -18,24 +17,19 @@ Mazes
 Memory  
 Microcontroller [Flush] (Not to be confused with Royal Flu$h)  
 MorseCode + Translated Morse Code by Tharagon  
-Morsematics [Hexicube]  
 Motion Sense [Bashly]  
 Murder [Asmir]    
 Needy Beer [scripto]  
 Needy Capacitor  
 Needy Knobs  
-Needy Rotary Phone [Hexicube]  
 Needy Vent Gas + Needy Vent Gas Translated by Tharagon  
 Orientation Cube [Perky]  
 Passwords + Passwords Translated by Tharagon  
-Plumbing [Hexicube]  
 Probing [Perky]  
 Resistors [Onyxite]  
-Safety Safe [Hexicube]  
 Sea Shells [Asmir]  
 Shapeshift [Asmir]  
 Simon Says  
-Simon States [Hexicube]  
 Switches [Brian Fetter]  
 The Button/Big Button + Translated Button by Tharagon  
 Third Base [Asmir]  
@@ -52,11 +46,12 @@ Modules handled outside of TP (reviewed):
 
 Mod Name | IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | Help Message Modside/TP-side  
 --- | --- | --- | ---
-Adventure Game, by Spare Wizard: | IE | no (stated) | TP-Side  
+3D Maze, by Spare Wizard | IE | yes | modside 
+Adventure Game, by Spare Wizard: | IE | yes | modside  
 Adjacent Letters, by Timwi: | KM | (Default) | modside  
 Alphabet, by Mitterdoo: | IE | yes (stated) | modside  
 Needy Answering Questions, by Hexicube | IE | yes (stated) | modside
-Astrology, by Spare Wizard: | IE | yes | TP-Side  
+Astrology, by Spare Wizard: | IE | yes | modside  
 Battleship, by Timwi: | KM | (Default) | modside  
 Big Circle, by CaitSith2: | IE | yes (stated) | modside  
 Bitmaps, by Timwi: | KM | (Default) | modside 
@@ -104,7 +99,8 @@ Modules Against Humanity, by Flamanis: | KM | (Default) | TP-Side
 Monsplode Trading Cards, by clutterArranger: | IE | yes (stated) | modside  
 Monsplode Fight, by clutterArranger: | IE | yes (stated) | TP-Side  
 Who’s that Monsplode? By clutterArranger: | KM | (Default) | There actually isn't one. It just says "" which isn't helpful. Though it is a needy, so it's not like it's that big of a deal.  
-Morse-A-Maze, by CaitSith2: | IE | no (stated) | modside  
+Morse-A-Maze, by CaitSith2: | IE | yes (stated) | modside  
+Morsematics, by Hexicube: | IE | yes | modside  
 Mouse In The Maze, by Konqi: | KM | (Default) | modside 
 Mystic Square, by Konqi: | IE | yes | modside  
 Neutralization, by SL7205: | KM | (Default) | TP-Side   
@@ -112,17 +108,21 @@ Number Pad, by mitterdoo: | IE | yes (stated) | modside
 Only Connect, by Timwi: | KM | (Default) | modside 
 Perspective Pegs, by Spare Wizard: | IE | yes (stated) | modside  
 Perplexing Wires, by Timwi: | KM  | (Default) | modside  
+Needy Rotary Phone, by Hexicube: | IE | yes | modside  
 Rhythms, by Trainzack: | IE | no (stated) | TP-Side  
 Piano Keys, by Ash: | IE | no (stated) | TP-Side  
+Plumbing, by Hexicube: | IE | yes | modside  
 Point Of Order, by Timwi: | IE | yes (stated) | modside  
 Rock-Paper-Scissors-Lizard-Spock, by Timwi: | KM | (Default) | modside  
 Round Keypad, by Hexicube: | IE | yes (stated) | modside  
-Rubiks Cube, by Timwi: | IE | yes (stated) | modside 
+Rubiks Cube, by Timwi: | IE | yes (stated) | modside  
+Safety Safe, by Hexicube: | IE | yes | modside  
 The Screw, by SL7205: | KM | (Default) | TP-Side  
 S.E.T., by Timwi: | KM | (Default) | modside  
 Semaphore, by Ash: | IE | no (stated) | modside  
 Silly Slots, by Perky: | IE | yes | modside  
 Simon Screams, by Timwi: | IE | yes | modside  
+Simon States, by Hexicube: | IE | yes | modside  
 Skewed Slots, by Samfun123: | IE | yes (stated) | TP-Side  
 Souvenir, by Timwi: | KM | (Default) | modside 
 Square Button, by Hexicube | IE | yes (stated) | modside  
@@ -148,7 +148,6 @@ Burglar Alarm, by Marksam32
 Button Masher, by McDude73 KM | (Default) | may not have help message  
 Button Sequences, by ZekNikZ  
 Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel  
-Error Codes, by mookieg849  
 Faulty Backgrounds, by JoketteWuzHere  
 Flags, by Piggered  
 Font Selector, by JoketteWuzHere  
@@ -178,17 +177,19 @@ Skyrim, by Royal Flu$h
 Sonic The Hedgehog, by Royal Flu$h  
 Symbolic Coordinates, by Royal Flu$h  
 Timezones, by federan  
+European Travel, by Royal Flu$h  
 Visual Impairment, by KingBranBran  
 Waste Management, by red and Inova 
-
-Modules soon gaining compatibility:  
-European Travel, by Royal Flu$h (Samfun123)  
 
 Modules not containing TP Support:  
 Dating Sim, by ExE (Technically unsupported, since the module is broken)  
 Error Codes, by mookieg849  
+Lego, by ZekNikZ  
+Logic Gates, by Groover
+The London Underground, by Royal Flu$h  
 Rapid Buttons, by Royal Flu$h  
-The Stopwatch, by Royal Flu$h
+The Stopwatch, by Royal Flu$h  
+The Wire, by Royal Flu$h
 
 Unsupported Modules:  
 Filibuster, by Mock Army  
