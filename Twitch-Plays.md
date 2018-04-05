@@ -49,17 +49,25 @@ Mod Name | IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | H
 3D Maze, by Spare Wizard | IE | yes | modside 
 Adventure Game, by Spare Wizard: | IE | yes | modside  
 Adjacent Letters, by Timwi: | KM | (Default) | modside  
+Algebra, by Royal Flu$h: | KM | (Default) | modside  
 Alphabet, by Mitterdoo: | IE | yes (stated) | modside  
 Needy Answering Questions, by Hexicube | IE | yes (stated) | modside
 Astrology, by Spare Wizard: | IE | yes | modside  
+Backgrounds, by JoketteWuzHere: | KM | (Default) | modside   
 Battleship, by Timwi: | KM | (Default) | modside  
 Big Circle, by CaitSith2: | IE | yes (stated) | modside  
-Bitmaps, by Timwi: | KM | (Default) | modside 
+Binary LEDs, by Willowyn: | IE | yes (stated) | modside  
+Bitmaps, by Timwi: | KM | (Default) | modside  
 Bitwise Operations, by Virepri: | KM | (Default) | TP-Side  
 Blind Alley, by Timwi: | KM | (Default) | modside  
+Blind Maze, by JoketteWuzHere | KM | (Default) | modside  
 Boolean Venn Diagrams, by ZekNikZ: | KM | (Default) | TP-Side  
+Braille, by Timwi: | IE | yes | modside  
 Broken Buttons, by Samfun123: | KM | (Default) | TP-Side  
 The Bulb, by Timwi: | IE | possibly | modside  
+Burglar Alarm, by Marksam32: | KM | (Default) | modside  
+Button Masher, by McDude73: | KM | (Default) | TP-Side  
+Button Sequences, by ZekNikZ: | IE | yes (stated) | modside  
 Caesar Cipher, by Eluminate: | KM | (Default) | modside  
 Cheap Checkout, by Samfun123: | IE | yes (stated) | TP-Side  
 Chess Module, by Flamanis: | IE | no (stated) | TP-Side  
@@ -131,6 +139,7 @@ Symbol Cycle, by Timwi: | IE | yes | modside
 Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side  
 Text Field, by SL7205: | KM | (Default) | TP-Side  
 Tic-Tac-Toe, by Timwi: | KM | (Default) | modside 
+Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel | IE | yes (stated) | TP-Side 
 Web Design, by SL7205: | KM | (Default) | TP-Side  
 Wire Placement, by Timwi: | KM | (Default) | modside  
 Word Search, by Timwi: | IE | yes | modside  
@@ -139,15 +148,6 @@ Yahtzee, by Timwi: | IE | yes (stated)| modside
 Zoo, by Timwi: | IE | yes | modside  
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
-Algebra, by Royal Flu$h  
-Backgrounds, by JoketteWuzHere: KM | (Default)  
-Binary LEDs, by Willowyn: IE | yes  
-Blind Maze, by JoketteWuzHere: KM | (Default)  
-Braille, by Timwi  
-Burglar Alarm, by Marksam32  
-Button Masher, by McDude73 KM | (Default) | may not have help message  
-Button Sequences, by ZekNikZ  
-Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel  
 Faulty Backgrounds, by JoketteWuzHere  
 Flags, by Piggered  
 Font Selector, by JoketteWuzHere  
