@@ -158,6 +158,7 @@ Identity Parade, by Royal Flu$h
 iPhone, by Royal Flu$h  
 The Jukebox, by Royal Flu$h  
 LED Grid, by Royal Flu$h  
+Logic Gates, by Groover  
 Maintenance, by Royal Flu$h  
 Mashematics, by Marksam32  
 Modern Cipher, by TheFe  
@@ -185,7 +186,6 @@ Modules not containing TP Support:
 Dating Sim, by ExE (Technically unsupported, since the module is broken)  
 Error Codes, by mookieg849  
 Lego, by ZekNikZ  
-Logic Gates, by Groover
 The London Underground, by Royal Flu$h  
 Rapid Buttons, by Royal Flu$h  
 The Stopwatch, by Royal Flu$h  
