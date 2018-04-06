@@ -174,7 +174,6 @@ Modules not yet reviewed, and are compatible (All help messages are modside):
 Faulty Backgrounds, by JoketteWuzHere  
 Font Select, by JoketteWuzHere  
 Game of Life and Cruel Game of Life by Eotall (Yes I know Cruel Game of Life is 'broken' but it's still TP compatible)  
-
 Sink, by Jokette  
 Sonic The Hedgehog, by Royal Flu$h  
 Symbolic Coordinates, by Royal Flu$h  
