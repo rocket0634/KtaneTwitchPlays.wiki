@@ -96,6 +96,7 @@ Gridlock, by Timwi: | IE | yes (stated) | modside
 Hexamaze, by Timwi: | IE | yes | modside  
 HTTP Response, by SL7205: | KM | (Default) | TP-Side  
 Human Resources, by Timwi: | IE | yes (stated) | modside  
+Hunting, by taggedjc: | KM | (Deafult) | modside  
 Ice Cream, by ZekNikZ: | IE | yes | modside  
 Identity Parade, by Royal Flu$h: | IE | yes (stated) | modside  
 iPhone, by Royal Flu$h: | IE | yes (stated) | modside  
@@ -173,7 +174,7 @@ Modules not yet reviewed, and are compatible (All help messages are modside):
 Faulty Backgrounds, by JoketteWuzHere  
 Font Select, by JoketteWuzHere  
 Game of Life and Cruel Game of Life by Eotall (Yes I know Cruel Game of Life is 'broken' but it's still TP compatible)  
-Hunting, by taggedjc  
+
 Sink, by Jokette  
 Sonic The Hedgehog, by Royal Flu$h  
 Symbolic Coordinates, by Royal Flu$h  
