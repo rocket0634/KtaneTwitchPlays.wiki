@@ -136,7 +136,7 @@ Point Of Order, by Timwi: | IE | yes (stated) | modside
 Poker, by Royal Flu$h: | KM | (Default) | modside  
 Polyhedral Maze, by Timwi: | IE | yes (stated) | modside  
 Press X, by ThatGuyCalledJules: | IE | yes (stated) | modside  
-QR Code, by SL7205: KM | (Default) | none  
+QR Code, by SL7205: | KM | (Default) | none  
 Radiator, by red and Inova: | KM | (Default) | modside  
 Rhythms, by Trainzack: | IE | no (stated) | TP-Side  
 Rock-Paper-Scissors-Lizard-Spock, by Timwi: | KM | (Default) | modside  
