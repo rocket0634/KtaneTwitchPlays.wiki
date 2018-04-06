@@ -85,12 +85,15 @@ Creation Module, by Samfun123: | IE | yes (stated) | TP-Side
 Cruel Piano Keys, by Ash: | IE | no (stated) | TP-Side  
 Double-Oh, by Timwi: | IE | yes | modside  
 Fast Math, by SL7205: | KM | (Default) | TP-Side  
+Faulty Backgrounds, by JoketteWuzHere: | KM | (Default) | modside
 Festive Piano Keys, by Ash: | IE | no (stated) | TP-Side  
 FizzBuzz, by ZekNikZ: | KM | (Default) | TP-Side  
 Flags, by Piggered: | IE | no (stated) | modside  
 Follow The Leader, by Timwi: | KM | (Default) | modside  
+Font Select, by JoketteWuzHere: | KM | (Default) | modside  
 Forget Me Not, by Hexicube: | IE | yes (stated) | modside
 Friendship, by Timwi: | IE | yes | modside  
+Game of Life, by Eotall: | KM | (Default) | modside  
 The Gamepad, by Samfun123: | KM | (Default) | modside  
 Gridlock, by Timwi: | IE | yes (stated) | modside  
 Hexamaze, by Timwi: | IE | yes | modside  
@@ -154,14 +157,18 @@ Simon Screams, by Timwi: | IE | yes | modside
 Simon States, by Hexicube: | IE | yes | modside  
 Skewed Slots, by Samfun123: | IE | yes (stated) | TP-Side  
 Skyrim, by Royal Flu$h: | IE | yes (stated) | modside  
+Sonic The Hedgehog, by Royal Flu$h: | KM | (Default) | modside  
 Souvenir, by Timwi: | KM | (Default) | modside 
 Square Button, by Hexicube | IE | yes (stated) | modside  
 The Swan, by Royal Flu$h: | IE | yes | modside
 Symbol Cycle, by Timwi: | IE | yes | modside  
+Symbolic Coordinates, by Royal Flu$h: | KM | (Default) | modside  
 Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side  
 Text Field, by SL7205: | KM | (Default) | TP-Side  
 Tic-Tac-Toe, by Timwi: | KM | (Default) | modside 
+Timezones, by federan: | KM | (Default) | modside  
 Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel: | IE | yes (stated) | TP-Side 
+Visual Impairment, by KingBranBran: | IE | yes | modside  
 Waste Management, by red and Inova: | KM | (Default) | modside  
 Web Design, by SL7205: | KM | (Default) | TP-Side  
 Wire Placement, by Timwi: | KM | (Default) | modside  
@@ -171,15 +178,8 @@ Yahtzee, by Timwi: | IE | yes (stated)| modside
 Zoo, by Timwi: | IE | yes | modside  
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
-Faulty Backgrounds, by JoketteWuzHere  
-Font Select, by JoketteWuzHere  
-Game of Life and Cruel Game of Life by Eotall (Yes I know Cruel Game of Life is 'broken' but it's still TP compatible)  
-Sink, by Jokette  
-Sonic The Hedgehog, by Royal Flu$h  
-Symbolic Coordinates, by Royal Flu$h  
-Timezones, by federan  
+Cruel Game of Life by Eotall (Waiting for Sam update)  
 European Travel, by Royal Flu$h  
-Visual Impairment, by KingBranBran  
 
 Modules not containing TP Support:  
 Dating Sim, by ExE (Technically unsupported, since the module is broken)  
@@ -188,6 +188,7 @@ Lego, by ZekNikZ
 The London Underground, by Royal Flu$h  
 Rapid Buttons, by Royal Flu$h  
 The Stopwatch, by Royal Flu$h  
+Sink, by JoketteWuzHere (broken)  
 The Wire, by Royal Flu$h
 
 Unsupported Modules:  
