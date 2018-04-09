@@ -191,6 +191,7 @@ Lego, by ZekNikZ
 The London Underground, by Royal Flu$h  
 Rapid Buttons, by Royal Flu$h  
 Sink, by JoketteWuzHere (broken)  
+The Sun, by Royal Flu$h  
 The Wire, by Royal Flu$h
 
 Unsupported Modules:  
