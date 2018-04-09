@@ -84,6 +84,7 @@ Coordinates, by Timwi: | IE | yes | modside
 Creation Module, by Samfun123: | IE | yes (stated) | TP-Side  
 Cruel Piano Keys, by Ash: | IE | no (stated) | TP-Side  
 Double-Oh, by Timwi: | IE | yes | modside  
+European Travel, by Royal Flu$h: | IE | yes | modside
 Fast Math, by SL7205: | KM | (Default) | TP-Side  
 Faulty Backgrounds, by JoketteWuzHere: | KM | (Default) | modside
 Festive Piano Keys, by Ash: | IE | no (stated) | TP-Side  
@@ -165,6 +166,7 @@ Symbol Cycle, by Timwi: | IE | yes | modside
 Symbolic Coordinates, by Royal Flu$h: | KM | (Default) | modside  
 Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side  
 Text Field, by SL7205: | KM | (Default) | TP-Side  
+The Stopwatch, by Royal Flu$h: | IE | yes | modside
 Tic-Tac-Toe, by Timwi: | KM | (Default) | modside 
 Timezones, by federan: | KM | (Default) | modside  
 Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel: | IE | yes (stated) | TP-Side 
@@ -179,15 +181,15 @@ Zoo, by Timwi: | IE | yes | modside
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
 Cruel Game of Life by Eotall (Waiting for Sam update)  
-European Travel, by Royal Flu$h  
+Grid Matching, by Windesign
 
 Modules not containing TP Support:  
+Color Decoding, by Windesign  
 Dating Sim, by ExE (Technically unsupported, since the module is broken)  
 Error Codes, by mookieg849  
 Lego, by ZekNikZ  
 The London Underground, by Royal Flu$h  
 Rapid Buttons, by Royal Flu$h  
-The Stopwatch, by Royal Flu$h  
 Sink, by JoketteWuzHere (broken)  
 The Wire, by Royal Flu$h
 
