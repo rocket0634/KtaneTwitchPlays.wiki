@@ -185,7 +185,6 @@ Grid Matching, by Windesign
 
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
-Dating Sim, by ExE (Technically unsupported, since the module is broken)  
 Error Codes, by mookieg849  
 Lego, by ZekNikZ  
 The London Underground, by Royal Flu$h  
@@ -195,6 +194,7 @@ The Sun, by Royal Flu$h
 The Wire, by Royal Flu$h
 
 Unsupported Modules:  
+Dating Sim, by ExE  
 Filibuster, by Mock Army  
 Lights Out, by AshBash   
 Painting, by AshBash  
