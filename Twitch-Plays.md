@@ -135,6 +135,7 @@ Perspective Pegs, by Spare Wizard: | IE | yes (stated) | modside
 Perplexing Wires, by Timwi: | KM  | (Default) | modside  
 Piano Keys, by Ash: | IE | no (stated) | TP-Side  
 Pie, by KingBranBran: | IE | yes (stated) | modside  
+Playfair Cipher, by Maca: | IE | yes (stated) | modside  
 Plumbing, by Hexicube: | IE | yes | modside  
 Poetry, by clutterArranger: | KM | (Default) | modside  
 Point Of Order, by Timwi: | IE | yes (stated) | modside  
