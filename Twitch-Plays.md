@@ -184,6 +184,9 @@ Modules not yet reviewed, and are compatible (All help messages are modside):
 Cruel Game of Life by Eotall (Waiting for Sam update)  
 Grid Matching, by Windesign
 
+Unknown:  
+Playfair Cipher, by Maca
+
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
 Error Codes, by mookieg849  
