@@ -153,7 +153,7 @@ Rubiks Cube, by Timwi: | IE | yes (stated) | modside
 Safety Safe, by Hexicube: | IE | yes | modside  
 The Screw, by SL7205: | KM | (Default) | TP-Side  
 S.E.T., by Timwi: | KM | (Default) | modside  
-Semaphore, by Ash: | IE | no (stated) | modside  
+Semaphore, by Ash: | IE | yes (stated) | modside  
 Silly Slots, by Perky: | IE | yes | modside  
 Simon Screams, by Timwi: | IE | yes | modside  
 Simon States, by Hexicube: | IE | yes | modside  
