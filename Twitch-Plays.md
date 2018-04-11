@@ -182,7 +182,7 @@ Zoo, by Timwi: | IE | yes | modside
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
 Cruel Game of Life by Eotall (Waiting for Sam update)  
-Grid Matching, by Windesign
+Grid Matching, by Windesign  
 Tangrams, by Ash
 
 Unknown:  
