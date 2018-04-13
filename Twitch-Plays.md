@@ -166,6 +166,7 @@ The Swan, by Royal Flu$h: | IE | yes | modside
 Symbol Cycle, by Timwi: | IE | yes | modside  
 Symbolic Coordinates, by Royal Flu$h: | KM | (Default) | modside  
 Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side  
+Tangrams, by Ash: | IE | yes (stated) | modside  
 Text Field, by SL7205: | KM | (Default) | TP-Side  
 The Stopwatch, by Royal Flu$h: | IE | yes | modside
 Tic-Tac-Toe, by Timwi: | KM | (Default) | modside 
@@ -183,7 +184,6 @@ Zoo, by Timwi: | IE | yes | modside
 Modules not yet reviewed, and are compatible (All help messages are modside):  
 Cruel Game of Life by Eotall (Waiting for Sam update)  
 Grid Matching, by Windesign  
-Tangrams, by Ash
 
 Unknown:  
 Playfair Cipher, by Maca
