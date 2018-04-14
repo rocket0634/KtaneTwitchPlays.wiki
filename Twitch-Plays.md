@@ -157,6 +157,7 @@ Semaphore, by Ash: | IE | yes (stated) | modside
 Silly Slots, by Perky: | IE | yes | modside  
 Simon Screams, by Timwi: | IE | yes | modside  
 Simon States, by Hexicube: | IE | yes | modside  
+Sink, by JoketteWuzHere: | KM | (default) | modside
 Skewed Slots, by Samfun123: | IE | yes (stated) | TP-Side  
 Skyrim, by Royal Flu$h: | IE | yes (stated) | modside  
 Sonic The Hedgehog, by Royal Flu$h: | KM | (Default) | modside  
@@ -194,7 +195,6 @@ Error Codes, by mookieg849
 Lego, by ZekNikZ  
 The London Underground, by Royal Flu$h  
 Rapid Buttons, by Royal Flu$h  
-Sink, by JoketteWuzHere (broken)  
 The Sun, by Royal Flu$h  
 The Wire, by Royal Flu$h
 
