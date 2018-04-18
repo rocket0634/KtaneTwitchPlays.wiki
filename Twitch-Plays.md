@@ -187,10 +187,14 @@ Cruel Game of Life by Eotall (Waiting for Sam update)
 Grid Matching, by Windesign  
 
 Unknown:  
-Playfair Cipher, by Maca
+Cooking, by Marksam32  
+The Number, by Red031000  
+Playfair Cipher, by Maca  
+Superlogic, by Timwi
 
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
+The Cube, by Royal Flu$h  
 Error Codes, by mookieg849  
 Lego, by ZekNikZ  
 The London Underground, by Royal Flu$h  
