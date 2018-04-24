@@ -8,7 +8,7 @@ When running the project, you will run into this error:
 ```OmniSharp.MSBuild.ProjectLoader```  
 ```The reference assemblies for framework ".NETFramework,Version=v3.5,Profile=Unity Full v3.5" were not found. To resolve this, install the SDK or Targeting Pack for this framework version or retarget your application to a version of the framework for which you have the SDK or Targeting Pack installed. Note that assemblies will be resolved from the Global Assembly Cache (GAC) and will be used in place of reference assemblies. Therefore your assembly may not be correctly targeted for the framework you intend.```
 
-The only known way around this error is by typing `export FrameworkPathOverride=/usr/lib/mono/4.5` in the Terminal of Visual Studio Code every time the program is run. This only needs to be run once if VSC was opened. It does not need to be run before every build.
+The only known way around this error is by typing `export FrameworkPathOverride=/usr/lib/mono/2.0` in the Terminal of Visual Studio Code every time the program is run. This only needs to be run once if VSC was opened. It does not need to be run before every build.
 
 [Temp: CSProj]  
 CSproj files are very specific, requiring hardcoded locations for certain files that could possibly be located in other places for different systems. There are plans to make these dynamic- possibly using self created symlinks/environment variables, but until then, these locations will need to be changed manually. To find these files needed for building, locate your Steam directory, then go to steamapps\common\Keep Talking and Nobody Explodes\ktane_Data\Managed\  
