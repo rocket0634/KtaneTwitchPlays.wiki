@@ -7,7 +7,8 @@ Cryptography [Perky]
 Curriculum [Fixdoll]  
 Edgework [ZekNikZ | Ion Lee]  
 Emoji Math [MockArmy]  
-English Test [Lupo511]  
+English Test [Lupo511] 
+Error Codes [mookieg849]   
 Extended Password [taggedjc+TWGaming]  
 Foreign Exchange Rates [Perky]  
 Keypad  
@@ -184,6 +185,8 @@ Zoo, by Timwi: | IE | yes | modside
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
 Cruel Game of Life by Eotall (Waiting for Sam update)  
+Dr. Doctor, by Livio  
+Forget Everything, by Hexicube  
 Grid Matching, by Windesign  
 
 Unknown:  
@@ -195,11 +198,12 @@ Superlogic, by Timwi
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
 The Cube, by Royal Flu$h  
-Error Codes, by mookieg849  
 Lego, by ZekNikZ  
 The London Underground, by Royal Flu$h  
+The Moon, by Royal Flu$h  
 Rapid Buttons, by Royal Flu$h  
 The Sun, by Royal Flu$h  
+Tax Reports, by Royal Flu$h  
 The Wire, by Royal Flu$h
 
 Unsupported Modules:  
