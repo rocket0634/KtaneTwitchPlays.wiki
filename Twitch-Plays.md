@@ -199,6 +199,7 @@ Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel: | IE | yes | TP-Si
 Visual Impairment, by KingBranBran: | IE | yes | modside  
 Waste Management, by red and Inova: | KM | (Default) | modside  
 Web Design, by SL7205: | KM | (Default) | TP-Side  
+The Wire, by Royal Flu$h | IE | maybe | modside  
 Wire Placement, by Timwi: | KM | (Default) | modside  
 Word Search, by Timwi: | IE | yes | modside  
 X01, by SillyPuppy: | KM | (Default) | modside  
@@ -208,8 +209,6 @@ Zoo, by Timwi: | IE | yes | modside
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
 Game of Life, by Eotall - No Source Available  
-Rapid Buttons, by Royal Flu$h  
-The Wire, by Royal Flu$h
 
 Not reviewed:  
 The Cube  
@@ -220,12 +219,14 @@ Marble Tumble
 The Moon  
 Simon Shrieks  
 Synonyms  
+The Wire
 
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
 Complex Keypads, by AAces  
 Greek Calculus, by billy_bao  
 Lego, by ZekNikZ  
+Rapid Buttons, by Royal Flu$h  
 Tax Returns, by Royal Flu$h (Waiting for PR merge)
 
 Unsupported Modules:  
