@@ -45,168 +45,191 @@ Word Scramble [MockArmy]
 
 Modules handled outside of TP (reviewed):  
 
-Mod Name | IEnumerator/KMSelectable | Does The Right Thing? : Stated/Default | Help Message Modside/TP-side  
+Mod Name | IEnumerator/KMSelectable | Does The Right Thing? (yes/no/default) | Help Message Modside/TP-side  
 --- | --- | --- | ---
 3D Maze, by Spare Wizard | IE | yes | modside 
 Adventure Game, by Spare Wizard: | IE | yes | modside  
 Adjacent Letters, by Timwi: | KM | (Default) | modside  
 Algebra, by Royal Flu$h: | KM | (Default) | modside  
-Alphabet, by Mitterdoo: | IE | yes (stated) | modside  
-Needy Answering Questions, by Hexicube | IE | yes (stated) | modside
+Alphabet, by Mitterdoo: | IE | yes | modside  
+Needy Answering Questions, by Hexicube | IE | yes | modside
 Astrology, by Spare Wizard: | IE | yes | modside  
 Backgrounds, by JoketteWuzHere: | KM | (Default) | modside   
 Battleship, by Timwi: | KM | (Default) | modside  
-Big Circle, by CaitSith2: | IE | yes (stated) | modside  
-Binary LEDs, by Willowyn: | IE | yes (stated) | modside  
+Big Circle, by CaitSith2: | IE | yes | modside  
+Binary LEDs, by Willowyn: | IE | yes | modside  
 Bitmaps, by Timwi: | KM | (Default) | modside  
 Bitwise Operations, by Virepri: | KM | (Default) | TP-Side  
 Blind Alley, by Timwi: | KM | (Default) | modside  
 Blind Maze, by JoketteWuzHere | KM | (Default) | modside  
 Boolean Venn Diagrams, by ZekNikZ: | KM | (Default) | TP-Side  
 Braille, by Timwi: | IE | yes | modside  
-Broken Buttons, by Samfun123: | KM | (Default) | TP-Side  
+Broken Buttons, by Samfun123: | KM | (Default) | modside  
 The Bulb, by Timwi: | IE | possibly | modside  
 Burglar Alarm, by Marksam32: | KM | (Default) | modside  
 Button Masher, by McDude73: | KM | (Default) | TP-Side  
-Button Sequences, by ZekNikZ: | IE | yes (stated) | modside  
+Button Sequences, by ZekNikZ: | IE | yes | modside  
 Caesar Cipher, by Eluminate: | KM | (Default) | modside  
-Cheap Checkout, by Samfun123: | IE | yes (stated) | TP-Side  
-Chess Module, by Flamanis: | IE | no (stated) | TP-Side  
+Cheap Checkout, by Samfun123: | IE | yes | modside  
+Chess Module, by Flamanis: | IE | no | TP-Side  
 The Clock, by Timwi: | IE | yes | modside  
-Colour Flash, by Ash: | IE | no (stated) | TP-Side  
-Color Generator, by EternityShack: | IE | yes (stated) | modside  
+The Code, by Livio: | KM | (Default) | modside  
+Colour Flash, by Ash: | IE | no | TP-Side  
+Color Generator, by EternityShack: | IE | yes | modside  
 Color Math, by SL7205: | KM | (Default) | TP-Side  
 Colored Squares, by Timwi: | KM | (Default) | modside 
 Colored Switches, by Timwi: | IE | yes | modside  
-Combination Lock, by Mock Army: | IE | no (stated) | TP-Side  
+Cooking, by Marksam32: | KM | (Default) | modside  
+Combination Lock, by Mock Army: | IE | no | TP-Side  
 Complicated Buttons, by ZekNikZ: | KM | (Default) | TP-Side  
 Connection Check, by clutterArranger: | KM | (Default) | TP-Side  
 Coordinates, by Timwi: | IE | yes | modside  
-Creation Module, by Samfun123: | IE | yes (stated) | TP-Side  
-Cruel Piano Keys, by Ash: | IE | no (stated) | TP-Side  
+Creation Module, by Samfun123: | IE | yes | modside  
+Cruel Piano Keys, by Ash: | IE | no | TP-Side  
+The Cube, by Royal Flu$h: | IE | yes | modside
 Double-Oh, by Timwi: | IE | yes | modside  
+Digital Root, by Red031000: | KM | (default) | modside  
+Dr. Doctor, by Livio: | IE | maybe | modside  
 European Travel, by Royal Flu$h: | IE | yes | modside
 Fast Math, by SL7205: | KM | (Default) | TP-Side  
 Faulty Backgrounds, by JoketteWuzHere: | KM | (Default) | modside
-Festive Piano Keys, by Ash: | IE | no (stated) | TP-Side  
-FizzBuzz, by ZekNikZ: | KM | (Default) | TP-Side  
-Flags, by Piggered: | IE | no (stated) | modside  
+Festive Piano Keys, by Ash: | IE | no | TP-Side  
+FizzBuzz, by ZekNikZ: | KM | (Default) | modside  
+Flags, by Piggered: | IE | no | modside  
 Follow The Leader, by Timwi: | KM | (Default) | modside  
 Font Select, by JoketteWuzHere: | KM | (Default) | modside  
-Forget Me Not, by Hexicube: | IE | yes (stated) | modside
+Forget Everything, by Hexicube: | IE | yes | modside  
+Forget Me Not, by Hexicube: | IE | yes | modside  
 Friendship, by Timwi: | IE | yes | modside  
 Game of Life, by Eotall: | KM | (Default) | modside  
 The Gamepad, by Samfun123: | KM | (Default) | modside  
-Gridlock, by Timwi: | IE | yes (stated) | modside  
+Graffiti Numbers, by Royal Flu$h: | IE | yes | modside  
+Gridlock, by Timwi: | IE | yes | modside  
+Grid Matching, by Windesign: | -- | (Default) | modside  
 Hexamaze, by Timwi: | IE | yes | modside  
 HTTP Response, by SL7205: | KM | (Default) | TP-Side  
-Human Resources, by Timwi: | IE | yes (stated) | modside  
+Human Resources, by Timwi: | IE | yes | modside  
 Hunting, by taggedjc: | KM | (Deafult) | modside  
 Ice Cream, by ZekNikZ: | IE | yes | modside  
-Identity Parade, by Royal Flu$h: | IE | yes (stated) | modside  
-iPhone, by Royal Flu$h: | IE | yes (stated) | modside  
+Identity Parade, by Royal Flu$h: | IE | yes | modside  
+iPhone, by Royal Flu$h: | IE | yes | modside  
+The Jewel Vault, by Royal Flu&h: | IE | yes | modside  
 The Jukebox, by Royal Flu$h: | KM | (Default) | modside  
-Laundry, by Flamanis: | IE | yes (stated) | TP-Side  
+Laundry, by Flamanis: | IE | yes | TP-Side  
+Lasers, by Riverbui: | IE | yes | modside  
 LED Encryption, by Virepri: | KM | (Default) | TP-Side  
 LED Grid, by Royal Flu$h: | KM | (Default) | modside  
 Light Cycle, by Timwi: | IE | yes | modside  
 Logic, by SL7205: | KM | (Default) | TP-Side  
+Logical Buttons, by MarkSam32: | KM | (Default) | modside  
 Logic Gates, by Groover: | KM | (Default) | modside  
-Mafia, by Timwi: | IE | yes (stated) | modside  
-Maintenance, by Royal Flu$h: | IE | no (stated) | modside
+The London Underground, by Royal Flu$h: | IE | yes | modside  
+Mafia, by Timwi: | IE | yes | modside  
+Maintenance, by Royal Flu$h: | IE | no | modside  
+Marble Tumble, by Timwi: | IE | yes | modside  
 Mashematics, by Marksam32: | KM | (Default) | modside  
-Mastermind Simple, by Eotall: | IE | yes (stated) | modside  
-Mastermind Cruel, by Eotall: | IE | yes (stated) | modside  
-Minesweeper, by Samfun123: | IE | yes (stated) | modside  
-Modern Cipher, by TheFe: | IE | yes (stated) | modside  
+Mastermind Simple, by Eotall: | IE | yes | modside  
+Mastermind Cruel, by Eotall: | IE | yes | modside  
+Minesweeper, by Samfun123: | IE | yes | modside  
+Modern Cipher, by TheFe: | IE | yes | modside  
 Modules Against Humanity, by Flamanis: | KM | (Default) | TP-Side  
-Monsplode Trading Cards, by clutterArranger: | IE | yes (stated) | modside  
-Monsplode Fight, by clutterArranger: | IE | yes (stated) | TP-Side  
+Monsplode Trading Cards, by clutterArranger: | IE | yes | modside  
+Monsplode Fight, by clutterArranger: | IE | yes | TP-Side  
 Who’s that Monsplode? By clutterArranger: | KM | (Default) | There actually isn't one. It just says "" which isn't helpful. Though it is a needy, so it's not like it's that big of a deal.  
+The Moon, by Royal Flu$h: | IE | yes | modside  
 Mortal Kombat, by Royal Flu$h: | KM | (Default) | modside  
-Morse-A-Maze, by CaitSith2: | IE | yes (stated) | modside  
+Morse-A-Maze, by CaitSith2: | IE | yes | modside  
 Morsematics, by Hexicube: | IE | yes | modside  
 Mouse In The Maze, by Konqi: | KM | (Default) | modside 
 Mystic Square, by Konqi: | IE | yes | modside  
 Neutralization, by SL7205: | KM | (Default) | TP-Side   
-Nonogram, by Piggered: | IE | no (stated) | modside  
-Number Pad, by mitterdoo: | IE | yes (stated) | modside  
+Nonogram, by Piggered: | IE | no | modside  
+Number Pad, by mitterdoo: | IE | yes | modside  
+The Number, by Red031000: | KM | (Default) | modside  
 Only Connect, by Timwi: | KM | (Default) | modside 
-Perspective Pegs, by Spare Wizard: | IE | yes (stated) | modside  
+Perspective Pegs, by Spare Wizard: | IE | yes | modside  
 Perplexing Wires, by Timwi: | KM  | (Default) | modside  
-Piano Keys, by Ash: | IE | no (stated) | TP-Side  
-Pie, by KingBranBran: | IE | yes (stated) | modside  
-Playfair Cipher, by Maca: | IE | yes (stated) | modside  
+Piano Keys, by Ash: | IE | no | TP-Side  
+Pie, by KingBranBran: | IE | yes | modside  
+Playfair Cipher, by Maca: | IE | yes | modside  
 Plumbing, by Hexicube: | IE | yes | modside  
 Poetry, by clutterArranger: | KM | (Default) | modside  
-Point Of Order, by Timwi: | IE | yes (stated) | modside  
+Point Of Order, by Timwi: | IE | yes | modside  
 Poker, by Royal Flu$h: | KM | (Default) | modside  
-Polyhedral Maze, by Timwi: | IE | yes (stated) | modside  
-Press X, by ThatGuyCalledJules: | IE | yes (stated) | modside  
+Polyhedral Maze, by Timwi: | IE | yes | modside  
+Press X, by ThatGuyCalledJules: | IE | yes | modside  
 QR Code, by SL7205: | KM | (Default) | none  
 Radiator, by red and Inova: | KM | (Default) | modside  
-Rhythms, by Trainzack: | IE | no (stated) | TP-Side  
+Rhythms, by Trainzack: | IE | no | TP-Side  
 Rock-Paper-Scissors-Lizard-Spock, by Timwi: | KM | (Default) | modside  
 Needy Rotary Phone, by Hexicube: | IE | yes | modside  
-Round Keypad, by Hexicube: | IE | yes (stated) | modside  
-Rubiks Clock, by Groover: | IE | no (stated) | modside
-Rubiks Cube, by Timwi: | IE | yes (stated) | modside  
+Round Keypad, by Hexicube: | IE | yes | modside  
+Rubiks Clock, by Groover: | IE | no | modside
+Rubiks Cube, by Timwi: | IE | yes | modside  
 Safety Safe, by Hexicube: | IE | yes | modside  
 The Screw, by SL7205: | KM | (Default) | TP-Side  
 S.E.T., by Timwi: | KM | (Default) | modside  
-Semaphore, by Ash: | IE | yes (stated) | modside  
+Semaphore, by Ash: | IE | yes | modside  
 Silly Slots, by Perky: | IE | yes | modside  
 Simon Screams, by Timwi: | IE | yes | modside  
+Simon Sends, by Timwi: | -- | (Default) | modside  
+Simon Shrieks, by Timwi: | IE | yes | modside  
+Simon Sings, by Timwi: | -- | (Default) | modside  
 Simon States, by Hexicube: | IE | yes | modside  
 Sink, by JoketteWuzHere: | KM | (default) | modside
-Skewed Slots, by Samfun123: | IE | yes (stated) | TP-Side  
-Skyrim, by Royal Flu$h: | IE | yes (stated) | modside  
+Skewed Slots, by Samfun123: | IE | yes | modside  
+Skyrim, by Royal Flu$h: | IE | yes | modside  
 Sonic The Hedgehog, by Royal Flu$h: | KM | (Default) | modside  
 Souvenir, by Timwi: | KM | (Default) | modside 
-Square Button, by Hexicube | IE | yes (stated) | modside  
+Square Button, by Hexicube: | IE | yes | modside  
+The Sun, by Royal Flu$h: | IE | yes | modside  
+Superlogic, by Timwi: | KM | (Default) | modside
 The Swan, by Royal Flu$h: | IE | yes | modside
 Symbol Cycle, by Timwi: | IE | yes | modside  
 Symbolic Coordinates, by Royal Flu$h: | KM | (Default) | modside  
 Symbolic Password, by ZekNikZ: | KM | (Default) | TP-Side  
-Tangrams, by Ash: | IE | yes (stated) | modside  
+Synonyms, by ThatGuyCalledJules: | IE | yes | modside  
+Tangrams, by Ash: | IE | yes | modside  
+Tap Code, by KingBranBran: | IE | yes | modside  
 Text Field, by SL7205: | KM | (Default) | TP-Side  
 The Stopwatch, by Royal Flu$h: | IE | yes | modside
 Tic-Tac-Toe, by Timwi: | KM | (Default) | modside 
 Timezones, by federan: | KM | (Default) | modside  
-Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel: | IE | yes (stated) | TP-Side 
+Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel: | IE | yes | TP-Side 
 Visual Impairment, by KingBranBran: | IE | yes | modside  
 Waste Management, by red and Inova: | KM | (Default) | modside  
 Web Design, by SL7205: | KM | (Default) | TP-Side  
 Wire Placement, by Timwi: | KM | (Default) | modside  
 Word Search, by Timwi: | IE | yes | modside  
+X01, by SillyPuppy: | KM | (Default) | modside  
 X-Ray, by Timwi: | KM | (Default) | modside  
-Yahtzee, by Timwi: | IE | yes (stated)| modside 
+Yahtzee, by Timwi: | IE | yes | modside 
 Zoo, by Timwi: | IE | yes | modside  
 
 Modules not yet reviewed, and are compatible (All help messages are modside):  
-Cruel Game of Life by Eotall (Waiting for Sam update)  
-Dr. Doctor, by Livio  
-Forget Everything, by Hexicube  
-Grid Matching, by Windesign  
+Game of Life, by Eotall - No Source Available  
+Rapid Buttons, by Royal Flu$h  
+The Wire, by Royal Flu$h
 
-Unknown:  
-Cooking, by Marksam32  
-The Number, by Red031000  
-Playfair Cipher, by Maca  
-Superlogic, by Timwi
+Not reviewed:  
+The Cube  
+Dr. Doctor  
+Forget Everything  
+Lasers (Not released)  
+Marble Tumble  
+The Moon  
+Simon Shrieks  
+Synonyms  
 
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
-The Cube, by Royal Flu$h  
+Complex Keypads, by AAces  
+Greek Calculus, by billy_bao  
 Lego, by ZekNikZ  
-The London Underground, by Royal Flu$h  
-The Moon, by Royal Flu$h  
-Rapid Buttons, by Royal Flu$h  
-The Sun, by Royal Flu$h  
-Tax Reports, by Royal Flu$h  
-The Wire, by Royal Flu$h
+Tax Returns, by Royal Flu$h (Waiting for PR merge)
 
 Unsupported Modules:  
+The Cruel Code, by Livio  
 Dating Sim, by ExE  
 Filibuster, by Mock Army  
 Lights Out, by AshBash   
