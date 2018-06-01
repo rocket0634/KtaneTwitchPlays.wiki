@@ -199,7 +199,7 @@ Translated Cheap Checkout (Supermercado Salvaje), by Ezekiel: | IE | yes | TP-Si
 Visual Impairment, by KingBranBran: | IE | yes | modside  
 Waste Management, by red and Inova: | KM | (Default) | modside  
 Web Design, by SL7205: | KM | (Default) | TP-Side  
-The Wire, by Royal Flu$h | IE | maybe | modside  
+The Wire, by Royal Flu$h | IE | no | modside  
 Wire Placement, by Timwi: | KM | (Default) | modside  
 Word Search, by Timwi: | IE | yes | modside  
 X01, by SillyPuppy: | KM | (Default) | modside  
@@ -213,13 +213,11 @@ Game of Life, by Eotall - No Source Available
 Not reviewed:  
 The Cube  
 Dr. Doctor  
-Forget Everything  
 Lasers (Not released)  
 Marble Tumble  
 The Moon  
 Simon Shrieks  
 Synonyms  
-The Wire
 
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
