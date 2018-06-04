@@ -15,7 +15,7 @@ CSproj files are very specific, requiring hardcoded locations for certain files 
 The files you will need:  
 * Assembly-CSharp.dll
 * UnityEngine.dll
-* UnityEngine.UI.dll
+* UnityEngine.UI.dll  
 Change the files in TwitchPlaysAssembly.csproj for those three files, as well as at the bottom of the file, decide if you want to copy the build or not to the Twitch Plays folder. If so, swap copy with cp and change that directory accordingly.  
 
 
