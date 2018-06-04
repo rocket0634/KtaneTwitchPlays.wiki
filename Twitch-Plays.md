@@ -213,6 +213,7 @@ Game of Life, by Eotall - No Source Available
 Not reviewed:  
 The Cube  
 Dr. Doctor  
+Greek Calculus, by billy_bao  
 Lasers (Not released)  
 Marble Tumble  
 The Moon  
@@ -222,7 +223,6 @@ Synonyms
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
 Complex Keypads, by AAces  
-Greek Calculus, by billy_bao  
 Lego, by ZekNikZ  
 Rapid Buttons, by Royal Flu$h  
 Tax Returns, by Royal Flu$h (Waiting for PR merge)
