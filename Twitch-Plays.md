@@ -213,8 +213,7 @@ Game of Life, by Eotall - No Source Available
 Not reviewed:  
 The Cube  
 Dr. Doctor  
-Greek Calculus, by billy_bao  
-Lasers (Not released)  
+Greek Calculus, by billy_bao   
 Marble Tumble  
 The Moon  
 Simon Shrieks  
