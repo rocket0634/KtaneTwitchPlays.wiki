@@ -225,7 +225,8 @@ Complex Keypads, by AAces
 Lego, by ZekNikZ  
 Rapid Buttons, by Royal Flu$h  
 Subways, by AAces  
-Tax Returns, by Royal Flu$h (Waiting for PR merge)
+Tax Returns, by Royal Flu$h (Waiting for PR merge)  
+Turtle Robot, by Groover
 
 Unsupported Modules:  
 The Cruel Code, by Livio  
