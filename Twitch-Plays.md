@@ -89,7 +89,7 @@ Cruel Piano Keys, by Ash: | IE | no | TP-Side
 The Cube, by Royal Flu$h: | IE | yes | modside
 Double-Oh, by Timwi: | IE | yes | modside  
 Digital Root, by Red031000: | KM | (default) | modside  
-Dr. Doctor, by Livio: | IE | maybe | modside  
+Dr. Doctor, by Livio: | IE | yes | modside  
 European Travel, by Royal Flu$h: | IE | yes | modside
 Fast Math, by SL7205: | KM | (Default) | TP-Side  
 Faulty Backgrounds, by JoketteWuzHere: | KM | (Default) | modside
@@ -104,6 +104,7 @@ Friendship, by Timwi: | IE | yes | modside
 Game of Life, by Eotall: | KM | (Default) | modside  
 The Gamepad, by Samfun123: | KM | (Default) | modside  
 Graffiti Numbers, by Royal Flu$h: | IE | yes | modside  
+Greek Calculus, by billy_bao: | IE | no | modside  
 Gridlock, by Timwi: | IE | yes | modside  
 Grid Matching, by Windesign: | -- | (Default) | modside  
 Hexamaze, by Timwi: | IE | yes | modside  
@@ -211,13 +212,7 @@ Modules not yet reviewed, and are compatible (All help messages are modside):
 Game of Life, by Eotall - No Source Available  
 
 Not reviewed:  
-The Cube  
-Dr. Doctor  
-Greek Calculus, by billy_bao   
-Marble Tumble  
-The Moon  
-Simon Shrieks  
-Synonyms  
+Turtle Robot, by Groover  
 
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
