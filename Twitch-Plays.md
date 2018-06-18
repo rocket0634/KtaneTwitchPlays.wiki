@@ -201,6 +201,7 @@ Visual Impairment, by KingBranBran: | IE | yes | modside
 Waste Management, by red and Inova: | KM | (Default) | modside  
 Web Design, by SL7205: | KM | (Default) | TP-Side  
 The Wire, by Royal Flu$h | IE | no | modside  
+USA Maze, by Riverbui | KM | (default) | modside  
 Wire Placement, by Timwi: | KM | (Default) | modside  
 Word Search, by Timwi: | IE | yes | modside  
 X01, by SillyPuppy: | KM | (Default) | modside  
@@ -212,14 +213,17 @@ Modules not yet reviewed, and are compatible (All help messages are modside):
 Game of Life, by Eotall - No Source Available  
 
 Not reviewed:  
+Calendar, by AAces  
+Complex Buttons, by AAces  
+Lasers, by Timwi  
+Subways, by AAces  
 Turtle Robot, by Groover  
 
 Modules not containing TP Support:  
 Color Decoding, by Windesign  
-Complex Keypads, by AAces  
+Guitar Chords, by Royal Flu$h  
 Lego, by ZekNikZ  
 Rapid Buttons, by Royal Flu$h  
-Subways, by AAces  
 Tax Returns, by Royal Flu$h (Waiting for PR merge)  
 Turtle Robot, by Groover
 
