@@ -131,6 +131,8 @@ Marble Tumble, by Timwi: | IE | yes | modside
 Mashematics, by Marksam32: | KM | (Default) | modside  
 Mastermind Simple, by Eotall: | IE | yes | modside  
 Mastermind Cruel, by Eotall: | IE | yes | modside  
+Maze Scrambler, by JoketteWuzHere: | KM | (default) | modside  
+Mineseeker, by Riverbui: | KM | (default) | modside  
 Minesweeper, by Samfun123: | IE | yes | modside  
 Modern Cipher, by TheFe: | IE | yes | modside  
 Modules Against Humanity, by Flamanis: | KM | (Default) | TP-Side  
@@ -213,6 +215,7 @@ Modules not yet reviewed, and are compatible (All help messages are modside):
 Game of Life, by Eotall - No Source Available  
 
 Not reviewed:  
+Black Hole, by Timwi  
 Calendar, by AAces  
 Complex Buttons, by AAces  
 Lasers, by Timwi  
@@ -220,11 +223,15 @@ Subways, by AAces
 Turtle Robot, by Groover  
 
 Modules not containing TP Support:  
+Binary Tree, by billy_bao  
 Color Decoding, by Windesign  
 Guitar Chords, by Royal Flu$h  
-Lego, by ZekNikZ  
+Lego, by ZekNikZ 
+Lightspeed, by Royal Flu$h
 Rapid Buttons, by Royal Flu$h  
+Simon's Star, by Royal Flu$h  
 Tax Returns, by Royal Flu$h (Waiting for PR merge)  
+The Time Keeper, by AAces  
 Turtle Robot, by Groover
 
 Unsupported Modules:  
