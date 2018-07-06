@@ -216,19 +216,19 @@ Yahtzee, by Timwi: | IE | yes | modside
 Zoo, by Timwi: | IE | yes | modside  
 
 Not reviewed:  
+Binary Tree, by billy_bao (Awaiting Pull)  
 Black Hole, by Timwi  
 Lasers, by Timwi  
-Tax Returns, by Royal Flu$h  
+Tax Returns, by Royal Flu$h   
+The Time Keeper, by AAces  
 
 Modules not containing TP Support:  
-Binary Tree, by billy_bao  
 Color Decoding, by Windesign  
 Guitar Chords, by Royal Flu$h  
 Lego, by ZekNikZ 
 Lightspeed, by Royal Flu$h
 Rapid Buttons, by Royal Flu$h  
-Simon's Star, by Royal Flu$h   
-The Time Keeper, by AAces  
+Simon's Star, by Royal Flu$h  
 
 Unsupported Modules:  
 The Cruel Code, by Livio  
