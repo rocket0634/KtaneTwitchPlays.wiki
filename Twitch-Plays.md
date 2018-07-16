@@ -139,7 +139,7 @@ Minesweeper, by Samfun123: | IE | yes | modside
 Modern Cipher, by TheFe: | IE | yes | modside  
 Modules Against Humanity, by Flamanis: | KM | yes | TP-Side  
 Monsplode Trading Cards, by clutterArranger: | IE | yes | modside  
-Monsplode Fight, by clutterArranger: | IE | yes | TP-Side  
+Monsplode Fight, by clutterArranger: | IE | yes | modside  
 Who’s that Monsplode? By clutterArranger: | KM | yes | There actually isn't one. It just says "" which isn't helpful. Though it is a needy, so it's not like it's that big of a deal.  
 The Moon, by Royal Flu$h: | IE | yes | modside  
 Mortal Kombat, by Royal Flu$h: | KM | yes | modside  
