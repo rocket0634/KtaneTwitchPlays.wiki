@@ -1,3 +1,5 @@
+**Due to something recently updating - likely Visual Studio Code itself - this method of building Twitch Plays no longer works. I'll leave these instructions in case they still work for someone or as a backbone to getting this to work properly, but until another workaround is found or TP is set to build on DotNetCore rather than Unity Full v3.5, TP and other additional assemblies will not be buildable in Linux.**
+
 Requirements:
 1. Visual Studio Code: https://code.visualstudio.com/download
 2. DotNetCore: https://www.microsoft.com/net/learn/get-started/linux/rhel
