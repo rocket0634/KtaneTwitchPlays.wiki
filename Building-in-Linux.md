@@ -33,7 +33,6 @@ Here is an example of how the final file should look like:
 
 If you get errors with using ~, try using /home/[username] instead.
 
-For Unity building, you can find a Linux-compatible version of Unity here: https://download.unity3d.com/download_unity/9cba1c3a94f1/LinuxEditorInstaller/Unity.tar.xz (Version 2017.4.25f1)
-If anyone can find 2017.4.22f2 on Linux, please let me know, as the Unity Hub only always links the latest version, rather than letting you choose any version.
+For Unity building, you can find a Linux-compatible version of Unity here: https://download.unity3d.com/download_unity/eb4bc6fa7f1d/LinuxEditorInstaller/Unity.tar.xz (Version 2017.4.22)
 You can also download the Unity Hub here, for Linux: https://forum.unity.com/forums/unity-hub.142/
 More details on building the Unity side of TP will be available in the future.
