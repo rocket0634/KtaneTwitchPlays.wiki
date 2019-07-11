@@ -1,6 +1,6 @@
 Requirements:
 1. Visual Studio Code: https://code.visualstudio.com/download
-2. DotNetCore: https://dotnet.microsoft.com/download/linux-package-manager/ubuntu18-04/sdk-2.1.603
+2. DotNetCore: https://dotnet.microsoft.com/download/linux-package-manager/ubuntu18-04/sdk-2.1.701
 3. The latest version of mono-devel: https://www.mono-project.com/download/stable/#download-lin
 4. C# Extension for Visual Studio Code: You may install this within Visual Studio Code by pressing Ctrl+Shift+X and searching C# to download and install the extension.
 
