@@ -38,7 +38,7 @@ When building the project, you will run into this error:
 ```OmniSharp.MSBuild.ProjectLoader```  
 ```The reference assemblies for framework ".NETFramework,Version=v3.5,Profile=Unity Full v3.5" were not found. To resolve this, install the SDK or Targeting Pack for this framework version or retarget your application to a version of the framework for which you have the SDK or Targeting Pack installed. Note that assemblies will be resolved from the Global Assembly Cache (GAC) and will be used in place of reference assemblies. Therefore your assembly may not be correctly targeted for the framework you intend.```
 
-The only known way around this error is by typing `export FrameworkPathOverride=/usr/lib/mono/2.0-api` in the Terminal of Visual Studio Code every time the program is run. This only needs to be run once if VSC was opened. It does not need to be run before every build. We aren't able to use the 4.0-api due to the fact TP is built on 3.5, and some features of 4.0 work differently than the ones in 3.5.
+The only known way around this error is by typing `export FrameworkPathOverride=/usr/lib/mono/3.5-api` in the Terminal of Visual Studio Code every time the program is run. This only needs to be run once if VSC was opened. It does not need to be run before every build. We aren't able to use the 4.0-api due to the fact TP is built on 3.5, and some features of 4.0 work differently than the ones in 3.5.
 
 For Unity building, you can find a Linux-compatible version of Unity here: https://download.unity3d.com/download_unity/eb4bc6fa7f1d/LinuxEditorInstaller/Unity.tar.xz (Version 2017.4.22)
 You can also download the Unity Hub here, for Linux: https://forum.unity.com/forums/unity-hub.142/
